@@ -54,7 +54,7 @@ ml = S("ml", fontSize=8.1, leading=9.8, textColor=GREY)
 mono_s = S("mono_s", fontName="M", fontSize=8.3, leading=11.8)
 
 def section(t, n):
-    return [Spacer(1,10),
+    return [Spacer(1,7),
             Paragraph(f"<font color='#8A94A0'>{n:02d} /</font> {t}", sec),
             HRFlowable(width="100%", thickness=0.6, color=RULE, spaceBefore=3, spaceAfter=8)]
 
@@ -80,7 +80,7 @@ def entry(title, d, company, bullets, stk=None, stats=None):
     return blocks
 
 bul_in = S("bul_in", leftIndent=9, bulletIndent=0, spaceAfter=2.8, leading=13.6, bulletFontName="M-B", bulletFontSize=8, bulletColor=ACC_D)
-stack_in = S("stack_in", fontName="M", fontSize=7.6, leading=11, textColor=GREY, leftIndent=9, spaceBefore=7)
+stack_in = S("stack_in", fontName="M", fontSize=7.6, leading=11, textColor=GREY, leftIndent=9, spaceBefore=6)
 
 def obi_entry(title, d, company, bullets, stk, stats):
     left = [Paragraph(d, date), Spacer(1,12)]
@@ -91,7 +91,7 @@ def obi_entry(title, d, company, bullets, stk, stats):
     if stk: right.append(Paragraph("stack: "+stk, stack_in))
     t = Table([[left, right]], colWidths=[DATEW, CW-DATEW], hAlign="LEFT")
     t.setStyle(TableStyle([("LEFTPADDING",(0,0),(-1,-1),0),("RIGHTPADDING",(0,0),(-1,-1),0),
-                           ("TOPPADDING",(0,0),(-1,-1),0),("BOTTOMPADDING",(0,0),(-1,-1),12),
+                           ("TOPPADDING",(0,0),(-1,-1),0),("BOTTOMPADDING",(0,0),(-1,-1),4),
                            ("VALIGN",(0,0),(-1,-1),"TOP"),("TOPPADDING",(0,0),(0,0),2.2),
                            ("LEFTPADDING",(0,0),(0,0),0),("RIGHTPADDING",(0,0),(0,0),8)]))
     return t
@@ -126,8 +126,8 @@ def skills_block():
     t = Table([[Paragraph(k, key), Paragraph(v, val)] for k,v in rows], colWidths=[3.1*cm, CW-3.1*cm], hAlign="LEFT")
     t.setStyle(TableStyle([("BACKGROUND",(0,0),(-1,-1),CODE),("LINEBEFORE",(0,0),(0,-1),2,ACC_D),
         ("LEFTPADDING",(0,0),(0,-1),8),("LEFTPADDING",(1,0),(1,-1),0),("RIGHTPADDING",(0,0),(-1,-1),6),
-        ("TOPPADDING",(0,0),(-1,-1),3.4),("BOTTOMPADDING",(0,0),(-1,-1),3.4),
-        ("TOPPADDING",(0,0),(-1,0),8),("BOTTOMPADDING",(0,-1),(-1,-1),8),("VALIGN",(0,0),(-1,-1),"TOP")]))
+        ("TOPPADDING",(0,0),(-1,-1),1.8),("BOTTOMPADDING",(0,0),(-1,-1),1.8),
+        ("TOPPADDING",(0,0),(-1,0),6),("BOTTOMPADDING",(0,-1),(-1,-1),6),("VALIGN",(0,0),(-1,-1),"TOP")]))
     return t
 
 def edu(d, title, sub):
@@ -153,7 +153,7 @@ def footer_and_bg(c, doc):
         c.setFillColor(ACC); c.setFont("M-B", 11.5)
         c.drawString(LM+6, PH-2.8*cm, "> Platform & DevOps Engineer · Team Lead")
         c.setFillColor(colors.HexColor("#B8C2CC")); c.setFont("C", 10)
-        c.drawString(LM+6, PH-3.4*cm, "Developer Experience · Kubernetes & GitOps · DevSecOps · AI-augmented engineering")
+        c.drawString(LM+6, PH-3.4*cm, "Developer Experience · Kubernetes & GitOps · DevSecOps · AI agents for developer workflows")
         c.setFont("M", 7.8); c.setFillColor(colors.HexColor("#8FA0B0"))
         from reportlab.pdfbase.pdfmetrics import stringWidth
         ICON = colors.HexColor("#2DD4A7")
@@ -224,6 +224,7 @@ s += entry("Platform Engineer &amp; Team Lead", "Apr 2022 → now",
      "Created standardized <b>CI/CD and DevSecOps pipelines, adopted and still used by 12+ teams</b>; through continuous improvement, execution times have dropped by <b>more than 50%</b>.",
      "Pipeline scope: build and versioning (Maven, Gradle, Node), SAST, secret detection, dependency and container-image scanning, unit, E2E and contract testing (PACT).",
      "Built <b>golden paths</b>: standardized Dockerization, Helm/Kustomize packaging and GitOps delivery with ArgoCD, so teams ship autonomously without deep platform knowledge.",
+     "With my team, defined Kafka SLIs and built the Java and Node libraries that applications integrate to report them. As part of the golden paths, created an <b>AI agent skill</b> that analyses each application’s Spring Boot version and Kafka setup to reduce adoption time.",
      "Observability with Prometheus and Grafana, API management with Anypoint Flex Gateway, Kubernetes optimization and support.",
      "Mentor engineers and run DevOps workshops on pipelines, Kubernetes and delivery practices."],
     "Kubernetes · Helm · Kustomize · ArgoCD · GitLab CI · GitHub Actions · Terraform · GCP · AWS · Prometheus · Grafana · Keycloak",
