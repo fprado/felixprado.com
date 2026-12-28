@@ -46,7 +46,7 @@ role = S("role", fontName="C-B", fontSize=10.8, leading=13.2)
 org = S("org", fontName="C-I", fontSize=9.4, leading=12, textColor=GREY)
 date = S("date", fontName="M", fontSize=7.8, leading=11, textColor=ACC_D)
 bul = S("bul", leftIndent=DATEW+9, bulletIndent=DATEW, spaceAfter=2.8, leading=13.6, bulletFontName="M-B", bulletFontSize=8, bulletColor=ACC_D)
-stack = S("stack", fontName="M", fontSize=7.6, leading=11, textColor=GREY, leftIndent=DATEW+9, spaceBefore=3)
+stack = S("stack", fontName="M", fontSize=7.6, leading=11, textColor=GREY, leftIndent=DATEW+9, spaceBefore=7)
 key = S("key", fontName="M-B", fontSize=8, leading=11.4, textColor=ACC_D)
 val = S("val", fontSize=9.1, leading=11.6)
 mn = S("mn", fontName="M-B", fontSize=12.5, leading=14, textColor=ACC_D)
@@ -80,7 +80,7 @@ def entry(title, d, company, bullets, stk=None, stats=None):
     return blocks
 
 bul_in = S("bul_in", leftIndent=9, bulletIndent=0, spaceAfter=2.8, leading=13.6, bulletFontName="M-B", bulletFontSize=8, bulletColor=ACC_D)
-stack_in = S("stack_in", fontName="M", fontSize=7.6, leading=11, textColor=GREY, leftIndent=9, spaceBefore=3)
+stack_in = S("stack_in", fontName="M", fontSize=7.6, leading=11, textColor=GREY, leftIndent=9, spaceBefore=7)
 
 def obi_entry(title, d, company, bullets, stk, stats):
     left = [Paragraph(d, date), Spacer(1,12)]
@@ -121,6 +121,7 @@ def skills_block():
             ("dev:", "Java · Kotlin · Spring Boot · Python · Go · Bash · REST / OpenAPI · event-driven architecture"),
             ("ai:", "<b>Claude Certified</b> · AI agents · spec-driven development (SDD) · prompt engineering · daily use of Claude, ChatGPT, Gemini, Codex"),
             ("leadership:", "Servant leadership · Management 3.0 · career-path design · mentoring · remote distributed teams · Scrum · Kanban"),
+            ("certs:", "Certified Kubernetes Application Developer (CKAD) · Claude Certified Associate Foundation · Claude Certified Architect Foundation (in progress)"),
             ("languages:", "Spanish (native) · English C1 (Cambridge CAE) · Italian B2 · French A2 · German A1")]
     t = Table([[Paragraph(k, key), Paragraph(v, val)] for k,v in rows], colWidths=[3.1*cm, CW-3.1*cm], hAlign="LEFT")
     t.setStyle(TableStyle([("BACKGROUND",(0,0),(-1,-1),CODE),("LINEBEFORE",(0,0),(0,-1),2,ACC_D),
@@ -218,7 +219,7 @@ s += section("skills", 2)
 s.append(skills_block())
 s += section("experience", 3)
 s += entry("Platform Engineer &amp; Team Lead", "Apr 2022 → now",
-    "Mindcurv (acquired by Accenture Song in 2025) · Remote · Client: major German DIY retailer",
+    "Mindcurv · Acquired by Accenture Song in 2025<br/>Remote · Client: major German DIY retailer",
     ["Lead a <b>team of 4 engineers</b> (DevOps, infrastructure, development) running the delivery platform of an e-commerce system with <b>50+ microservices on Kubernetes</b>.",
      "Created standardized <b>CI/CD and DevSecOps pipelines, adopted and still used by 12+ teams</b>; through continuous improvement, execution times have dropped by <b>more than 50%</b>.",
      "Pipeline scope: build and versioning (Maven, Gradle, Node), SAST, secret detection, dependency and container-image scanning, unit, E2E and contract testing (PACT).",
