@@ -49,7 +49,6 @@ jobs:
             --exclude 'linkedin\.com' --exclude 'statcounter\.com'
             --exclude 'felixprado\.com/files/' --exclude 'felixprado\.com/images/'
             --exclude '^https://felixprado\.com/(es/)?$'
-            --exclude 'fonts\.(googleapis|gstatic)\.com'
             index.html es/index.html
           fail: true
 
