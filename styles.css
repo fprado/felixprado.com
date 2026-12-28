@@ -206,12 +206,9 @@ h1 {
 }
 
 .tagline {
-  margin-top: 0.4rem;
+  margin-top: 0.6rem;
   color: var(--muted);
-}
-
-.tagline span {
-  display: block;
+  line-height: 1.6;
 }
 
 .hero-meta {
