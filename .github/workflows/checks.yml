@@ -1,0 +1,68 @@
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+  schedule:
+    - cron: "0 7 * * 1" # weekly: catches links that rot
+
+permissions:
+  contents: read
+
+jobs:
+  html:
+    name: HTML validity and language parity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate HTML
+        run: |
+          docker run --rm -v "$PWD:/site" ghcr.io/validator/validator:latest \
+            vnu --errors-only /site/index.html /site/es/index.html
+      - name: EN and ES stay aligned
+        run: |
+          python3 - <<'PY'
+          import re, sys
+          en = open("index.html", encoding="utf-8").read()
+          es = open("es/index.html", encoding="utf-8").read()
+          ids = lambda s: re.findall(r'\bid="([^"]+)"', s)
+          ok = True
+          for name, f in [("ids", ids), ("<li>", lambda s: re.findall(r"<li\b", s)),
+                          ("<article>", lambda s: re.findall(r"<article\b", s)),
+                          ("chips", lambda s: re.findall(r'class="s"', s))]:
+              a, b = f(en), f(es)
+              if a != b if name == "ids" else len(a) != len(b):
+                  print(f"MISMATCH {name}: en={len(a)} es={len(b)}"); ok = False
+          sys.exit(0 if ok else 1)
+          PY
+
+  links:
+    name: Links
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-retries 2 --timeout 20
+            --exclude 'linkedin\.com' --exclude 'statcounter\.com'
+            --exclude 'felixprado\.com/files/' --exclude 'felixprado\.com/images/'
+            --exclude '^https://felixprado\.com/(es/)?$'
+            --exclude 'fonts\.(googleapis|gstatic)\.com'
+            index.html es/index.html
+          fail: true
+
+  lighthouse:
+    name: Lighthouse
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Serve and audit both pages
+        run: |
+          python3 -m http.server 8080 &
+          sleep 2
+          npx --yes @lhci/cli@0.14 autorun --config=.lighthouserc.json

@@ -13,6 +13,8 @@ To preview, open `index.html` in a browser or run `python3 -m http.server` from 
 - `index.html`: English page, hand-written semantic HTML.
 - `es/index.html`: Spanish page. It is a separate hand-written copy, not generated. Since the 2026-12 content refresh it mirrors the English page exactly (same ids, same number of entries and chips).
 - `styles.css`: the only stylesheet, shared by both pages (`styles.css` from the English page, `../styles.css` from the Spanish one). Plain CSS with custom properties at the top (`--bg`, `--text`, `--muted`, `--line`, `--accent`) and an automatic dark palette via `prefers-color-scheme`. Single reading column (`--measure`), sticky header, no JavaScript.
+- `favicon.svg` (monogram "FP", follows the colour scheme), `images/apple-touch-icon.png`, `images/og-image.jpg` (1200x630 share card, same for both languages; regenerate it if the title or tagline changes), `robots.txt`, `sitemap.xml` (lists both pages with hreflang; update it if pages are added).
+- `.github/workflows/checks.yml` + `.lighthouserc.json`: CI on PRs/pushes and weekly. Jobs: HTML validation (vnu), EN/ES parity (ids, `<li>`, `<article>`, chips), link check (lychee) and Lighthouse (performance/a11y/SEO thresholds). The avatar `images/felixprado.jpg` is 224x224 (2x of the 112 px it is shown at); keep it small.
 - `images/`, `files/`: static assets. The Spanish page references images with `../images/...`.
 - No frameworks, icon fonts or scripts of our own (Bootstrap, jQuery and Font Awesome were removed in the 2026-12 redesign). The only third-party resources are the Inter font from Google Fonts and the StatCounter snippet.
 
