@@ -2,8 +2,8 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
     <title>Félix Prado | Platform &amp; DevOps Engineer · Team Lead</title>
     <meta name="description" content="Félix Prado is a Platform &amp; DevOps Engineer and Team Lead with 10+ years of experience. He builds internal platforms, CI/CD pipelines and golden paths on Kubernetes and GitOps that remove friction for developers.">
     <link rel="canonical" href="https://felixprado.com/">
@@ -19,459 +19,281 @@
     <meta property="og:locale" content="en_GB">
     <meta property="og:locale:alternate" content="es_ES">
     <meta name="twitter:card" content="summary">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:400,700&amp;display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body itemscope itemtype="https://schema.org/Person">
-    <script>
-      window.onload = function() {
-        var toggleFloatingMenu = function() {
-          $('.js-floating-nav').toggleClass('is-visible');
-          $('.js-floating-nav-trigger').toggleClass('is-open');
-        };
-        $(".background-card").css("min-height", window.screen.availHeight + "px");
-        $(".js-tooltip").tooltip();
-        $('.js-floating-nav-trigger').on('click', function(e) {
-          e.preventDefault();
-          toggleFloatingMenu();
-        });
-        $('.js-floating-nav a').on('click', toggleFloatingMenu);
-      }
-    </script>
-    <div class="container-fluid">
-      <div class="row main clearfix">
-        <a href="#" class="js-floating-nav-trigger floating-nav-trigger" role="button" aria-label="Menu">
-          <i class="fa fa-bars"></i>
-          <span class="close-icon">&times;</span>
-        </a>
-        <nav class="floating-nav js-floating-nav">
-        <ul class="list-unstyled">
-          <li>
-            <a href="./es/">
-              <i class="fa fa-globe"></i> Spanish Version </a>
-          </li>
-          <li>
-            <a href="#about">
-              <i class="fa fa-user"></i> About Félix </a>
-          </li>
-          <li>
-            <a href="#work-experience">
-              <i class="fa fa-building"></i> Work Experience </a>
-          </li>
-          <li>
-            <a href="#skills">
-              <i class="fa fa-code"></i> Skills </a>
-          </li>
-          <li>
-            <a href="#certifications">
-              <i class="fa fa-certificate"></i> Certifications </a>
-          </li>
-          <li>
-            <a href="#education">
-              <i class="fa fa-mortar-board"></i> Education </a>
-          </li>
-          <li>
-            <a href="#community">
-              <i class="fa fa-users"></i> Community &amp; Beyond Work </a>
-          </li>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap nav">
+        <a class="nav-name" href="#top">Félix Prado</a>
+        <ul class="nav-links" aria-label="Main navigation">
+        <li><a href="#about">Profile</a></li>
+        <li><a href="#work-experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#community">Community</a></li>
         </ul>
-      </nav>
-        <section class="col-md-3 card-wrapper profile-card-wrapper affix">
-          <div class="card profile-card">
-            <span class="profile-pic-container">
-              <div class="profile-pic">
-                <img class="media-object img-circle center-block" alt="Félix Prado" src="./images/felixprado.jpg" itemprop="image">
-              </div>
-              <div class="name-and-profession">
-                <h3 class="text-center text-bolder name" itemprop="name">Félix Prado</h3>
-                <h5 class="text-muted text-center">
-                  <b itemprop="jobTitle">Platform &amp; DevOps Engineer · Team Lead</b>
-                  <br>
-                  <br>Developer Experience · Kubernetes &amp; GitOps · DevSecOps · AI agents for developer workflows
-                  <br>
-                  <br>Telecommunication Engineering <br>M.Sc. Computer Engineering
-                </h5>
-              </div>
-            </span>
-            <hr>
-            <div class="contact-details clearfix">
-              <div class="detail">
-                <span class="icon">
-                  <i class="fa fa-lg fa-location-arrow"></i>
-                </span>
-                <span class="info"> Andalusia, Spain </span>
-              </div>
-              <div class="detail">
-                <span class="icon">
-                  <i class="fa fa-lg fa-envelope-o "></i>
-                </span>
-                <span class="info">
-                  <a href="mailto:mail@felixprado.com" class="link-disguise" itemprop="email">mail@felixprado.com</a>
-                </span>
-              </div>
-              <div class="detail">
-                <span class="icon" title="Languages">
-                  <i class="fa fa-lg fa-language"></i>
-                </span>
-                <span class="info"> Spanish (native), English (C1), Italian (B2), French (A2), German (A1) </span>
-              </div>
-              <div class="detail">
-                <span class="icon" title="CV">
-                  <i class="fa fa-file-pdf-o"></i>
-                </span>
-                <span class="info">
-                  <a href="https://felixprado.com/files/FelixPrado_CV_en.pdf">Curriculum Vitae</a>
-                </span>
-              </div>
-            </div>
-            <hr>
-            <div class="social-links text-center">
-              <a class="fa fa-linkedin fa-2x social-link link-linkedin" href="https://www.linkedin.com/in/felixprado" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"></a>
-              <a class="fa fa-camera fa-2x social-link link-camera" href="https://photos.felixprado.com" target="_blank" rel="noopener" aria-label="Photos" title="Photos"></a>
-              <a class="fa fa-lightbulb-o fa-2x social-link link-lightbulb-o" href="https://ideas.felixprado.com" target="_blank" rel="noopener" aria-label="Ideas" title="Ideas"></a>
-              <a class="fa fa-quote-right fa-2x social-link link-quote-right" href="https://quotes.felixprado.com" target="_blank" rel="noopener" aria-label="Quotes" title="Quotes"></a>
-            </div>
-          </div>
-        </section>
-        <section class="col-md-9 card-wrapper pull-right">
-          <div class="card background-card">
-            <div class="background-details">
-              <div class="detail" id="about">
-                <div class="icon">
-                  <i class="fa fa-lg fa-user"></i>
-                  <span class="mobile-title">Profile</span>
-                </div>
-                <div class="info">
-                  <h4 class="title text-uppercase"> Profile </h4>
-                  <div class="content" itemprop="description">
-                    <p>Platform Engineer and Team Lead with 10+ years across software engineering and infrastructure. I build internal platforms and <b>golden paths</b> that remove friction for developers, and I lead the people who run them.</p>
-                    <p>As a former backend developer (Java/Kotlin), I design platforms from the developer's side of the table. My style is servant leadership, and I am strong at turning strategy into working systems across distributed teams. I am currently applying generative AI and agents to platform and developer workflows.</p>
-                  </div>
-                </div>
-              </div>
-
-              <div class="detail" id="work-experience">
-                <div class="icon">
-                  <i class="fa fa-lg fa-building"></i>
-                  <span class="mobile-title">Work Experience</span>
-                </div>
-                <div class="info">
-                  <h4 class="title text-uppercase"> Work Experience </h4>
-                  <ul class="list-unstyled">
-                <li class="card card-nested clearfix">
-                  <div class="content has-sidebar">
-                    <p class="clear-margin-sm"><strong>Platform Engineer &amp; Team Lead</strong>,&nbsp; <a href="https://mindcurvgroup.com/en" target="_blank" rel="noopener">Mindcurv</a> <span class="text-muted"><em>· Acquired by Accenture Song in 2025</em></span></p>
-                    <p class="text-muted"><em>Remote · Client: major German DIY retailer</em></p>
-                    <p class="text-muted visible-xs visible-sm"><small>Apr 2022 - Currently</small></p>
-                      <ul class="impact list-unstyled">
-                        <li><strong>12+</strong><span>teams on the pipelines I built</span></li>
-                        <li><strong>&gt;50%</strong><span>faster pipeline runs, progressively</span></li>
-                        <li><strong>50+</strong><span>microservices on Kubernetes</span></li>
-                        <li><strong>4</strong><span>engineers led</span></li>
-                      </ul>
-                    <ul>
-                      <li>Lead a <strong>team of 4 engineers</strong> (DevOps, infrastructure, development) running the delivery platform of an e-commerce system with <strong>50+ microservices on Kubernetes</strong>.</li>
-                      <li>Created standardized <strong>CI/CD and DevSecOps pipelines, adopted and still used by 12+ teams</strong>; through continuous improvement, execution times have dropped by <strong>more than 50%</strong>.</li>
-                      <li>Pipeline scope: build and versioning (Maven, Gradle, Node), SAST, secret detection, dependency and container-image scanning, unit, E2E and contract testing (PACT).</li>
-                      <li>Built <strong>golden paths</strong>: standardized Dockerization, Helm/Kustomize packaging and GitOps delivery with ArgoCD, so teams ship autonomously without deep platform knowledge.</li>
-                      <li>With my team, defined Kafka SLIs and built the Java and Node libraries that applications integrate to report them. As part of the golden paths, created an <strong>AI agent skill</strong> that analyses each application's Spring Boot version and Kafka setup to reduce adoption time.</li>
-                      <li>Observability with Prometheus and Grafana, API management with Anypoint Flex Gateway, Kubernetes optimization and support.</li>
-                      <li>Mentor engineers and run DevOps workshops on pipelines, Kubernetes and delivery practices.</li>
-                    </ul>
-                    <p class="stack-line">🛠️ <strong>Stack:</strong> Kubernetes · Helm · Kustomize · ArgoCD · GitLab CI · GitHub Actions · Terraform · GCP · AWS · Prometheus · Grafana · Keycloak</p>
-                  </div>
-                  <div class="sidebar text-muted text-center hidden-xs hidden-sm">
-                    <p><strong>From:</strong>&nbsp;Apr 2022</p>
-                    <p><strong>Until:</strong>&nbsp;Currently</p>
-                  </div>
-                </li>
-                <li class="card card-nested clearfix">
-                  <div class="content has-sidebar">
-                    <p class="clear-margin-sm"><strong>Senior Software Engineer</strong>,&nbsp; <a href="https://www.solera.com/" target="_blank" rel="noopener">Solera</a></p>
-                    <p class="text-muted"><em>Sevilla, Spain</em></p>
-                    <p class="text-muted visible-xs visible-sm"><small>Jun 2021 - Mar 2022</small></p>
-                    <ul>
-                      <li>Backend architecture of <strong>12+ microservices</strong> providing data to several insurance tools and to mobile applications for a well-known truck manufacturer.</li>
-                      <li>Small team of two backend developers: built new features, maintained and fixed existing components, and improved monitoring across the software.</li>
-                      <li>Co-led the migration of the services from PCF to <strong>Kubernetes on VMware Tanzu</strong>, adapting pipelines and configuration with Concourse.</li>
-                    </ul>
-                    <p class="stack-line">🛠️ <strong>Stack:</strong> Java · Spring Boot · MySQL · MongoDB · Docker · Kubernetes · Concourse</p>
-                  </div>
-                  <div class="sidebar text-muted text-center hidden-xs hidden-sm">
-                    <p><strong>From:</strong>&nbsp;Jun 2021</p>
-                    <p><strong>Until:</strong>&nbsp;Mar 2022</p>
-                  </div>
-                </li>
-                <li class="card card-nested clearfix">
-                  <div class="content has-sidebar">
-                    <p class="clear-margin-sm"><strong>Senior Software Engineer &amp; Unit Lead</strong>,&nbsp; <a href="https://www.novatec-gmbh.de/en/" target="_blank" rel="noopener">Novatec</a></p>
-                    <p class="text-muted"><em>Granada, Spain · Automotive sector</em></p>
-                    <p class="text-muted visible-xs visible-sm"><small>Oct 2016 - May 2021</small></p>
-                    <ul>
-                      <li>Part of a major automotive project: development, deployment, monitoring and maintenance of components and applications on a <strong>microservices architecture</strong>.</li>
-                      <li>Full software lifecycle, from requirements to DevOps operations, in distributed Scrum and Kanban teams, with regular travel to Stuttgart.</li>
-                      <li>As <strong>Unit Lead</strong>: bridge between the company and a group of engineers, with career coaching, co-design of career paths, salary-raise budget and follow-up of their needs.</li>
-                      <li>Recruitment: assessed candidates and improved the interview process.</li>
-                    </ul>
-                    <p class="stack-line">🛠️ <strong>Stack:</strong> Java · Kotlin · Spring Boot · PostgreSQL · DB2 · Docker · Kubernetes · Jenkins · Azure DevOps · Ansible</p>
-                  </div>
-                  <div class="sidebar text-muted text-center hidden-xs hidden-sm">
-                    <p><strong>From:</strong>&nbsp;Oct 2016</p>
-                    <p><strong>Until:</strong>&nbsp;May 2021</p>
-                  </div>
-                </li>
-                <li class="card card-nested clearfix">
-                  <div class="content has-sidebar">
-                    <p class="clear-margin-sm"><strong>Software Developer &amp; Scrum Master</strong>,&nbsp; <a href="https://www.ericsson.com/en" target="_blank" rel="noopener">Ericsson</a></p>
-                    <p class="text-muted"><em>Málaga, Spain</em></p>
-                    <p class="text-muted visible-xs visible-sm"><small>Jul 2013 - Sep 2016</small></p>
-                    <ul>
-                      <li>Development, analysis, testing and debugging of <strong>SON-OM</strong>, a multi-vendor (Ericsson, NSN, Huawei, Alcatel-Lucent) network management system for automatic optimization of GSM, WCDMA and LTE radio networks.</li>
-                      <li>Scrum Master for one team: prepared and moderated the ceremonies and acted as interface with other teams, the Product Owner and the Agile Manager.</li>
-                    </ul>
-                    <p class="stack-line">🛠️ <strong>Stack:</strong> Java · Maven · MySQL · XML · GWT · Jenkins · Git · SVN · JIRA</p>
-                  </div>
-                  <div class="sidebar text-muted text-center hidden-xs hidden-sm">
-                    <p><strong>From:</strong>&nbsp;Jul 2013</p>
-                    <p><strong>Until:</strong>&nbsp;Sep 2016</p>
-                  </div>
-                </li>
-                <li class="card card-nested clearfix">
-                  <div class="content has-sidebar">
-                    <p class="clear-margin-sm"><strong>Research Assistant</strong>,&nbsp; University of Málaga</p>
-                    <p class="text-muted"><em>Software Engineering Research Group</em></p>
-                    <p class="text-muted visible-xs visible-sm"><small>Oct 2012 - Jul 2013</small></p>
-                    <ul>
-                      <li><strong>RESCUE project:</strong> research on software architecture for the Internet of Things, with Web Services (WS-*) and Service-Oriented Architecture.</li>
-                      <li>Orchestration of services over heterogeneous devices (motes, Raspberry Pi, .NET Gadgeteer).</li>
-                      <li>Talk “<a href="http://ws4d.e-technik.uni-rostock.de/wp-content/uploads/2012/10/Prado.pdf">Behaviour-Aware Compositions of Things using DPWS</a>” at the <a href="http://ws4d.e-technik.uni-rostock.de/workshop/workshop2012/">Workshop on (Embedded) Web Services</a>, Rostock, Germany.</li>
-                    </ul>
-                    <p class="stack-line">🛠️ <strong>Stack:</strong> DPWS · Web Services · Raspberry Pi · .NET Gadgeteer</p>
-                  </div>
-                  <div class="sidebar text-muted text-center hidden-xs hidden-sm">
-                    <p><strong>From:</strong>&nbsp;Oct 2012</p>
-                    <p><strong>Until:</strong>&nbsp;Jul 2013</p>
-                  </div>
-                </li>
-                  </ul>
-                </div>
-              </div>
-
-              <div class="detail" id="skills">
-                <div class="icon">
-                  <i class="fa fa-lg fa-code"></i>
-                  <span class="mobile-title">Skills</span>
-                </div>
-                <div class="info">
-                  <h4 class="title text-uppercase"> Skills </h4>
-                  <div class="content">
-                  <ul class="list-unstyled">
-                    <li class="card card-nested card-skills">
-                      <div class="skill-info">
-                        ⚙️ <strong>Platform</strong>
-                        <div class="space-top labels">
-                    <span class="label label-keyword">Kubernetes</span>
-                    <span class="label label-keyword">Helm</span>
-                    <span class="label label-keyword">Kustomize</span>
-                    <span class="label label-keyword">ArgoCD (GitOps)</span>
-                    <span class="label label-keyword">KEDA</span>
-                    <span class="label label-keyword">Docker</span>
-                    <span class="label label-keyword">Golden paths</span>
-                    <span class="label label-keyword">Self-service</span>
-                  </div>
-                      </div>
-                    </li>
-                    <li class="card card-nested card-skills">
-                      <div class="skill-info">
-                        🔁 <strong>CI/CD &amp; DevSecOps</strong>
-                        <div class="space-top labels">
-                    <span class="label label-keyword">GitLab CI</span>
-                    <span class="label label-keyword">GitHub Actions</span>
-                    <span class="label label-keyword">Jenkins</span>
-                    <span class="label label-keyword">Concourse</span>
-                    <span class="label label-keyword">Azure DevOps</span>
-                    <span class="label label-keyword">SAST</span>
-                    <span class="label label-keyword">Secret detection</span>
-                    <span class="label label-keyword">Image scanning</span>
-                  </div>
-                      </div>
-                    </li>
-                    <li class="card card-nested card-skills">
-                      <div class="skill-info">
-                        ☁️ <strong>Infrastructure</strong>
-                        <div class="space-top labels">
-                    <span class="label label-keyword">Terraform / OpenTofu</span>
-                    <span class="label label-keyword">GCP</span>
-                    <span class="label label-keyword">AWS</span>
-                    <span class="label label-keyword">Azure</span>
-                    <span class="label label-keyword">Linux</span>
-                  </div>
-                      </div>
-                    </li>
-                    <li class="card card-nested card-skills">
-                      <div class="skill-info">
-                        📊 <strong>Observability</strong>
-                        <div class="space-top labels">
-                    <span class="label label-keyword">Prometheus</span>
-                    <span class="label label-keyword">Grafana</span>
-                    <span class="label label-keyword">OpenTelemetry</span>
-                    <span class="label label-keyword">Logging</span>
-                    <span class="label label-keyword">SLOs</span>
-                  </div>
-                      </div>
-                    </li>
-                    <li class="card card-nested card-skills">
-                      <div class="skill-info">
-                        💻 <strong>Development</strong>
-                        <div class="space-top labels">
-                    <span class="label label-keyword">Java</span>
-                    <span class="label label-keyword">Kotlin</span>
-                    <span class="label label-keyword">Spring Boot</span>
-                    <span class="label label-keyword">Python</span>
-                    <span class="label label-keyword">Go</span>
-                    <span class="label label-keyword">Bash</span>
-                    <span class="label label-keyword">REST / OpenAPI</span>
-                    <span class="label label-keyword">Event-driven architecture</span>
-                  </div>
-                      </div>
-                    </li>
-                    <li class="card card-nested card-skills">
-                      <div class="skill-info">
-                        🤖 <strong>AI</strong>
-                        <div class="space-top labels">
-                    <span class="label label-keyword">Claude Certified</span>
-                    <span class="label label-keyword">AI agents</span>
-                    <span class="label label-keyword">Spec-driven development (SDD)</span>
-                    <span class="label label-keyword">Prompt engineering</span>
-                    <span class="label label-keyword">Claude · ChatGPT · Gemini · Codex</span>
-                  </div>
-                      </div>
-                    </li>
-                    <li class="card card-nested card-skills">
-                      <div class="skill-info">
-                        👥 <strong>Leadership</strong>
-                        <div class="space-top labels">
-                    <span class="label label-keyword">Servant leadership</span>
-                    <span class="label label-keyword">Management 3.0</span>
-                    <span class="label label-keyword">Career-path design</span>
-                    <span class="label label-keyword">Mentoring</span>
-                    <span class="label label-keyword">Remote distributed teams</span>
-                    <span class="label label-keyword">Scrum</span>
-                    <span class="label label-keyword">Kanban</span>
-                  </div>
-                      </div>
-                    </li>
-                  </ul>
-                  </div>
-                </div>
-              </div>
-
-              <div class="detail" id="certifications">
-                <div class="icon">
-                  <i class="fa fa-lg fa-certificate"></i>
-                  <span class="mobile-title">Certifications</span>
-                </div>
-                <div class="info">
-                  <h4 class="title text-uppercase"> Certifications </h4>
-                  <div class="content">
-                  <ul class="list-unstyled">
-                    <li class="card card-nested">
-                      <p class="clear-margin-sm">☸️ <strong>Certified Kubernetes Application Developer (CKAD)</strong>,&nbsp; CNCF</p>
-                      
-                    </li>
-                    <li class="card card-nested">
-                      <p class="clear-margin-sm">🤖 <strong>Claude Certified Associate Foundation</strong>,&nbsp; Anthropic</p>
-                      
-                    </li>
-                    <li class="card card-nested">
-                      <p class="clear-margin-sm">🏗️ <strong>Claude Certified Architect Foundation</strong>,&nbsp; Anthropic</p>
-                      <span class="label label-keyword">In progress</span>
-                    </li>
-                  </ul>
-                  </div>
-                </div>
-              </div>
-
-              <div class="detail" id="education">
-                <div class="icon">
-                  <i class="fa fa-lg fa-mortar-board"></i>
-                  <span class="mobile-title">Education</span>
-                </div>
-                <div class="info">
-                  <h4 class="title text-uppercase"> Education </h4>
-                  <div class="content">
-                  <ul class="list-unstyled">
-                    <li class="card card-nested">
-                      <div class="content has-sidebar">
-                        <p class="clear-margin-sm"><strong>💻🇮🇹 <a href="https://www4.ceda.polimi.it/manifesti/manifesti/controller/ManifestoPublic.do?evn_stampa=EVENTO&amp;tipo=PDF&amp;stampaSottoModuli=TRUE&amp;aa=2010&amp;k_cf=22&amp;k_corso_la=434&amp;ac_ins=0&amp;k_indir=T2A&amp;lang=EN&amp;tipoCorso=ALL_TIPO_CORSO&amp;caricaOffertaInvisibile=false&amp;semestre=ALL_SEMESTRI&amp;jaf_currentWFID=main">M.Sc. Computer Engineering</a></strong>,&nbsp; Politecnico di Milano</p>
-                        <p class="visible-xs visible-sm text-muted"><small>2010 - 2012</small></p>
-                        <p class="text-muted"><em><a href="https://www.time-association.org/double-degrees/">T.I.M.E.</a> double degree, English track · Thesis on HTTP-CoAP for IoT</em></p>
-                      </div>
-                      <div class="sidebar text-muted text-center hidden-xs hidden-sm">
-                        <p><strong>From:</strong>&nbsp;2010</p>
-                        <p><strong>Until:</strong>&nbsp;2012</p>
-                      </div>
-                    </li>
-                    <li class="card card-nested">
-                      <div class="content has-sidebar">
-                        <p class="clear-margin-sm"><strong>📶☀️ <a href="https://www.us.es/estudios/titulaciones/plan_85_17">Telecommunication Engineering (Telematics)</a></strong>,&nbsp; University of Sevilla</p>
-                        <p class="visible-xs visible-sm text-muted"><small>2005 - 2010</small></p>
-                        <ul class="text-muted">
-                          <li><em>Exchange year at Polytechnic University of Valencia (SICUE scholarship)</em></li>
-                          <li><em><span itemprop="award">🎖️ Top 100 admission record (9.24/10) · among the highest entrance exam scores (9.08/10), 2005</span></em></li>
-                        </ul>
-                      </div>
-                      <div class="sidebar text-muted text-center hidden-xs hidden-sm">
-                        <p><strong>From:</strong>&nbsp;2005</p>
-                        <p><strong>Until:</strong>&nbsp;2010</p>
-                      </div>
-                    </li>
-                  </ul>
-                  </div>
-                </div>
-              </div>
-
-              <div class="detail" id="community">
-                <div class="icon">
-                  <i class="fa fa-lg fa-users"></i>
-                  <span class="mobile-title">Community &amp; Beyond Work</span>
-                </div>
-                <div class="info">
-                  <h4 class="title text-uppercase"> Community &amp; Beyond Work </h4>
-                  <div class="content">
-                  <ul class="list-unstyled">
-                    <li class="card card-nested">
-                      <p class="clear-margin-sm">🤝 <strong>Promoter</strong>,&nbsp; Agile Granada</p>
-                      <p>Events, talks and workshops on Agile, Scrum and Management 3.0.</p>
-                    </li>
-                    <li class="card card-nested">
-                      <p class="clear-margin-sm">💖🌍 <strong>Volunteer</strong>,&nbsp; <a href="https://www.andaluciacompromisodigital.org/" target="_blank" rel="noopener">Andalucía Compromiso Digital</a></p>
-                      <p>Teaching new technologies to people with low digital skills: internet, security, Office suite and operating systems.</p>
-                    </li>
-                    <li class="card card-nested">
-                      <p class="clear-margin-sm">⛰️🏃‍♂️ <strong>Running</strong></p>
-                      <p><strong>50+ half marathons and 20 marathons</strong>, alternating road and trail running.</p>
-                    </li>
-                    <li class="card card-nested">
-                      <p class="clear-margin-sm">📸📚 <strong>Photography</strong> and curiosity</p>
-                      <p><a href="https://photos.felixprado.com" target="_blank" rel="noopener">Photography</a>, history, psychology and economics.</p>
-                    </li>
-                  </ul>
-                  </div>
-                </div>
-              </div>
-
-            </div>
-          </div>
-        </section>
+        <a class="lang" href="./es/" hreflang="es" lang="es">Español</a>
       </div>
-    </div>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.2.0/js/tooltip.js"></script>
+    </header>
+    <main id="main" class="wrap">
+      <section class="hero" id="top">
+        <img class="avatar" src="images/felixprado.jpg" alt="Félix Prado" width="112" height="112" itemprop="image">
+        <div class="hero-text">
+          <h1 itemprop="name">Félix Prado</h1>
+          <p class="role" itemprop="jobTitle">Platform &amp; DevOps Engineer · Team Lead</p>
+          <p class="tagline">
+          <span>Developer Experience · Kubernetes &amp; GitOps</span>
+          <span>DevSecOps · AI agents for developer workflows</span>
+          </p>
+          <p class="hero-meta">Andalusia, Spain · Spanish (native), English (C1), Italian (B2), French (A2), German (A1)</p>
+          <p class="actions">
+            <a class="btn primary" href="mailto:mail@felixprado.com" itemprop="email">mail@felixprado.com</a>
+            <a class="btn" href="https://felixprado.com/files/FelixPrado_CV_en.pdf">Curriculum Vitae (PDF)</a>
+            <a class="btn" href="https://www.linkedin.com/in/felixprado" target="_blank" rel="noopener">LinkedIn</a>
+          </p>
+          <p class="more"><a href="https://photos.felixprado.com" target="_blank" rel="noopener">Photos</a> · <a href="https://ideas.felixprado.com" target="_blank" rel="noopener">Ideas</a> · <a href="https://quotes.felixprado.com" target="_blank" rel="noopener">Quotes</a></p>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <h2>Profile</h2>
+        <div class="prose" itemprop="description">
+        <p>Platform Engineer and Team Lead with 10+ years across software engineering and infrastructure. I build internal platforms and <b>golden paths</b> that remove friction for developers, and I lead the people who run them.</p>
+        <p>As a former backend developer (Java/Kotlin), I design platforms from the developer's side of the table. My style is servant leadership, and I am strong at turning strategy into working systems across distributed teams. I am currently applying generative AI and agents to platform and developer workflows.</p>
+        </div>
+      </section>
+
+      <section class="section" id="work-experience">
+        <h2>Work Experience</h2>
+        <article class="entry">
+          <p class="entry-dates">Apr&nbsp;2022 → <br>Currently</p>
+          <div class="entry-body">
+            <h3 class="entry-title">Platform Engineer &amp; Team Lead</h3>
+            <p class="entry-org"><a href="https://mindcurvgroup.com/en" target="_blank" rel="noopener">Mindcurv</a> <span class="note">· Acquired by Accenture Song in 2025</span></p>
+            <p class="entry-meta">Remote · Client: major German DIY retailer</p>
+            <ul class="impact" aria-label="Key results">
+              <li><strong>12+</strong><span>teams on the pipelines I built</span></li>
+              <li><strong>&gt;50%</strong><span>faster pipeline runs, progressively</span></li>
+              <li><strong>50+</strong><span>microservices on Kubernetes</span></li>
+              <li><strong>4</strong><span>engineers led</span></li>
+            </ul>
+            <ul class="bullets">
+              <li>Lead a <strong>team of 4 engineers</strong> (DevOps, infrastructure, development) running the delivery platform of an e-commerce system with <strong>50+ microservices on Kubernetes</strong>.</li>
+              <li>Created standardized <strong>CI/CD and DevSecOps pipelines, adopted and still used by 12+ teams</strong>; through continuous improvement, execution times have dropped by <strong>more than 50%</strong>.</li>
+              <li>Pipeline scope: build and versioning (Maven, Gradle, Node), SAST, secret detection, dependency and container-image scanning, unit, E2E and contract testing (PACT).</li>
+              <li>Built <strong>golden paths</strong>: standardized Dockerization, Helm/Kustomize packaging and GitOps delivery with ArgoCD, so teams ship autonomously without deep platform knowledge.</li>
+              <li>With my team, defined Kafka SLIs and built the Java and Node libraries that applications integrate to report them. As part of the golden paths, created an <strong>AI agent skill</strong> that analyses each application's Spring Boot version and Kafka setup to reduce adoption time.</li>
+              <li>Observability with Prometheus and Grafana, API management with Anypoint Flex Gateway, Kubernetes optimization and support.</li>
+              <li>Mentor engineers and run DevOps workshops on pipelines, Kubernetes and delivery practices.</li>
+            </ul>
+            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">Kubernetes</span> <span class="s">Helm</span> <span class="s">Kustomize</span> <span class="s">ArgoCD</span> <span class="s">GitLab CI</span> <span class="s">GitHub Actions</span> <span class="s">Terraform</span> <span class="s">GCP</span> <span class="s">AWS</span> <span class="s">Prometheus</span> <span class="s">Grafana</span> <span class="s">Keycloak</span></p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-dates">Jun&nbsp;2021 → <br>Mar&nbsp;2022</p>
+          <div class="entry-body">
+            <h3 class="entry-title">Senior Software Engineer</h3>
+            <p class="entry-org"><a href="https://www.solera.com/" target="_blank" rel="noopener">Solera</a></p>
+            <p class="entry-meta">Sevilla, Spain</p>
+            <ul class="bullets">
+              <li>Backend architecture of <strong>12+ microservices</strong> providing data to several insurance tools and to mobile applications for a well-known truck manufacturer.</li>
+              <li>Small team of two backend developers: built new features, maintained and fixed existing components, and improved monitoring across the software.</li>
+              <li>Co-led the migration of the services from PCF to <strong>Kubernetes on VMware Tanzu</strong>, adapting pipelines and configuration with Concourse.</li>
+            </ul>
+            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">Java</span> <span class="s">Spring Boot</span> <span class="s">MySQL</span> <span class="s">MongoDB</span> <span class="s">Docker</span> <span class="s">Kubernetes</span> <span class="s">Concourse</span></p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-dates">Oct&nbsp;2016 → <br>May&nbsp;2021</p>
+          <div class="entry-body">
+            <h3 class="entry-title">Senior Software Engineer &amp; Unit Lead</h3>
+            <p class="entry-org"><a href="https://www.novatec-gmbh.de/en/" target="_blank" rel="noopener">Novatec</a></p>
+            <p class="entry-meta">Granada, Spain · Automotive sector</p>
+            <ul class="bullets">
+              <li>Part of a major automotive project: development, deployment, monitoring and maintenance of components and applications on a <strong>microservices architecture</strong>.</li>
+              <li>Full software lifecycle, from requirements to DevOps operations, in distributed Scrum and Kanban teams, with regular travel to Stuttgart.</li>
+              <li>As <strong>Unit Lead</strong>: bridge between the company and a group of engineers, with career coaching, co-design of career paths, salary-raise budget and follow-up of their needs.</li>
+              <li>Recruitment: assessed candidates and improved the interview process.</li>
+            </ul>
+            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">Java</span> <span class="s">Kotlin</span> <span class="s">Spring Boot</span> <span class="s">PostgreSQL</span> <span class="s">DB2</span> <span class="s">Docker</span> <span class="s">Kubernetes</span> <span class="s">Jenkins</span> <span class="s">Azure DevOps</span> <span class="s">Ansible</span></p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-dates">Jul&nbsp;2013 → <br>Sep&nbsp;2016</p>
+          <div class="entry-body">
+            <h3 class="entry-title">Software Developer &amp; Scrum Master</h3>
+            <p class="entry-org"><a href="https://www.ericsson.com/en" target="_blank" rel="noopener">Ericsson</a></p>
+            <p class="entry-meta">Málaga, Spain</p>
+            <ul class="bullets">
+              <li>Development, analysis, testing and debugging of <strong>SON-OM</strong>, a multi-vendor (Ericsson, NSN, Huawei, Alcatel-Lucent) network management system for automatic optimization of GSM, WCDMA and LTE radio networks.</li>
+              <li>Scrum Master for one team: prepared and moderated the ceremonies and acted as interface with other teams, the Product Owner and the Agile Manager.</li>
+            </ul>
+            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">Java</span> <span class="s">Maven</span> <span class="s">MySQL</span> <span class="s">XML</span> <span class="s">GWT</span> <span class="s">Jenkins</span> <span class="s">Git</span> <span class="s">SVN</span> <span class="s">JIRA</span></p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-dates">Oct&nbsp;2012 → <br>Jul&nbsp;2013</p>
+          <div class="entry-body">
+            <h3 class="entry-title">Research Assistant</h3>
+            <p class="entry-org">University of Málaga</p>
+            <p class="entry-meta">Software Engineering Research Group</p>
+            <ul class="bullets">
+              <li><strong>RESCUE project:</strong> research on software architecture for the Internet of Things, with Web Services (WS-*) and Service-Oriented Architecture.</li>
+              <li>Orchestration of services over heterogeneous devices (motes, Raspberry Pi, .NET Gadgeteer).</li>
+              <li>Talk “<a href="http://ws4d.e-technik.uni-rostock.de/wp-content/uploads/2012/10/Prado.pdf">Behaviour-Aware Compositions of Things using DPWS</a>” at the <a href="http://ws4d.e-technik.uni-rostock.de/workshop/workshop2012/">Workshop on (Embedded) Web Services</a>, Rostock, Germany.</li>
+            </ul>
+            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">DPWS</span> <span class="s">Web Services</span> <span class="s">Raspberry Pi</span> <span class="s">.NET Gadgeteer</span></p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" id="skills">
+        <h2>Skills</h2>
+        <dl class="skills">
+        <div class="skill">
+          <dt>⚙️ Platform</dt>
+          <dd><ul class="inline">
+            <li>Kubernetes</li>
+            <li>Helm</li>
+            <li>Kustomize</li>
+            <li>ArgoCD (GitOps)</li>
+            <li>KEDA</li>
+            <li>Docker</li>
+            <li>Golden paths</li>
+            <li>Self-service</li>
+          </ul></dd>
+        </div>
+        <div class="skill">
+          <dt>🔁 CI/CD &amp; DevSecOps</dt>
+          <dd><ul class="inline">
+            <li>GitLab CI</li>
+            <li>GitHub Actions</li>
+            <li>Jenkins</li>
+            <li>Concourse</li>
+            <li>Azure DevOps</li>
+            <li>SAST</li>
+            <li>Secret detection</li>
+            <li>Image scanning</li>
+          </ul></dd>
+        </div>
+        <div class="skill">
+          <dt>☁️ Infrastructure</dt>
+          <dd><ul class="inline">
+            <li>Terraform / OpenTofu</li>
+            <li>GCP</li>
+            <li>AWS</li>
+            <li>Azure</li>
+            <li>Linux</li>
+          </ul></dd>
+        </div>
+        <div class="skill">
+          <dt>📊 Observability</dt>
+          <dd><ul class="inline">
+            <li>Prometheus</li>
+            <li>Grafana</li>
+            <li>OpenTelemetry</li>
+            <li>Logging</li>
+            <li>SLOs</li>
+          </ul></dd>
+        </div>
+        <div class="skill">
+          <dt>💻 Development</dt>
+          <dd><ul class="inline">
+            <li>Java</li>
+            <li>Kotlin</li>
+            <li>Spring Boot</li>
+            <li>Python</li>
+            <li>Go</li>
+            <li>Bash</li>
+            <li>REST / OpenAPI</li>
+            <li>Event-driven architecture</li>
+          </ul></dd>
+        </div>
+        <div class="skill">
+          <dt>🤖 AI</dt>
+          <dd><ul class="inline">
+            <li>Claude Certified</li>
+            <li>AI agents</li>
+            <li>Spec-driven development (SDD)</li>
+            <li>Prompt engineering</li>
+            <li>Claude · ChatGPT · Gemini · Codex</li>
+          </ul></dd>
+        </div>
+        <div class="skill">
+          <dt>👥 Leadership</dt>
+          <dd><ul class="inline">
+            <li>Servant leadership</li>
+            <li>Management 3.0</li>
+            <li>Career-path design</li>
+            <li>Mentoring</li>
+            <li>Remote distributed teams</li>
+            <li>Scrum</li>
+            <li>Kanban</li>
+          </ul></dd>
+        </div>
+        </dl>
+      </section>
+
+      <section class="section" id="certifications">
+        <h2>Certifications</h2>
+        <ul class="certs">
+        <li class="cert"><span class="cert-name">☸️ <strong>Certified Kubernetes Application Developer (CKAD)</strong></span> <span class="issuer">CNCF</span></li>
+        <li class="cert"><span class="cert-name">🤖 <strong>Claude Certified Associate Foundation</strong></span> <span class="issuer">Anthropic</span></li>
+        <li class="cert"><span class="cert-name">🏗️ <strong>Claude Certified Architect Foundation</strong></span> <span class="issuer">Anthropic</span> <span class="tag">In progress</span></li>
+        </ul>
+      </section>
+
+      <section class="section" id="education">
+        <h2>Education</h2>
+        <article class="entry">
+          <p class="entry-dates">2010 – 2012</p>
+          <div class="entry-body">
+            <h3 class="entry-title">💻🇮🇹 <a href="https://www4.ceda.polimi.it/manifesti/manifesti/controller/ManifestoPublic.do?evn_stampa=EVENTO&amp;tipo=PDF&amp;stampaSottoModuli=TRUE&amp;aa=2010&amp;k_cf=22&amp;k_corso_la=434&amp;ac_ins=0&amp;k_indir=T2A&amp;lang=EN&amp;tipoCorso=ALL_TIPO_CORSO&amp;caricaOffertaInvisibile=false&amp;semestre=ALL_SEMESTRI&amp;jaf_currentWFID=main">M.Sc. Computer Engineering</a></h3>
+            <p class="entry-org">Politecnico di Milano</p>
+            <p class="entry-meta"><a href="https://www.time-association.org/double-degrees/">T.I.M.E.</a> double degree, English track · Thesis on HTTP-CoAP for IoT</p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-dates">2005 – 2010</p>
+          <div class="entry-body">
+            <h3 class="entry-title">📶☀️ <a href="https://www.us.es/estudios/titulaciones/plan_85_17">Telecommunication Engineering (Telematics)</a></h3>
+            <p class="entry-org">University of Sevilla</p>
+            <ul class="bullets muted">
+              <li>Exchange year at Polytechnic University of Valencia (SICUE scholarship)</li>
+              <li><span itemprop="award">🎖️ Top 100 admission record (9.24/10) · among the highest entrance exam scores (9.08/10), 2005</span></li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" id="community">
+        <h2>Community &amp; Beyond Work</h2>
+        <ul class="items">
+        <li>
+          <p class="item-title">🤝 <strong>Promoter</strong>,&nbsp; Agile Granada</p>
+          <p class="item-body">Events, talks and workshops on Agile, Scrum and Management 3.0.</p>
+        </li>
+        <li>
+          <p class="item-title">💖🌍 <strong>Volunteer</strong>,&nbsp; <a href="https://www.andaluciacompromisodigital.org/" target="_blank" rel="noopener">Andalucía Compromiso Digital</a></p>
+          <p class="item-body">Teaching new technologies to people with low digital skills: internet, security, Office suite and operating systems.</p>
+        </li>
+        <li>
+          <p class="item-title">⛰️🏃‍♂️ <strong>Running</strong></p>
+          <p class="item-body"><strong>50+ half marathons and 20 marathons</strong>, alternating road and trail running.</p>
+        </li>
+        <li>
+          <p class="item-title">📸📚 <strong>Photography</strong> and curiosity</p>
+          <p class="item-body"><a href="https://photos.felixprado.com" target="_blank" rel="noopener">Photography</a>, history, psychology and economics.</p>
+        </li>
+        </ul>
+      </section>
+    </main>
+
     <!-- Default Statcounter code for felixprado.com -->
     <script type="text/javascript">
       var sc_project = 12451629;
