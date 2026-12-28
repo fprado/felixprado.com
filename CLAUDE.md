@@ -10,13 +10,13 @@ To preview, open `index.html` in a browser or run `python3 -m http.server` from 
 
 ## Structure
 
-- `index.html`: English page, about 650 lines of hand-written HTML.
+- `index.html`: English page, hand-written semantic HTML.
 - `es/index.html`: Spanish page. It is a separate hand-written copy, not generated. Since the 2026-12 content refresh it mirrors the English page exactly (same ids, same number of entries and chips).
-- `styles.css`: the only stylesheet, shared by both pages (`styles.css` from the English page, `../styles.css` from the Spanish one).
+- `styles.css`: the only stylesheet, shared by both pages (`styles.css` from the English page, `../styles.css` from the Spanish one). Plain CSS with custom properties at the top (`--bg`, `--text`, `--muted`, `--line`, `--accent`) and an automatic dark palette via `prefers-color-scheme`. Single reading column (`--measure`), sticky header, no JavaScript.
 - `images/`, `files/`: static assets. The Spanish page references images with `../images/...`.
-- Third-party libraries (Bootstrap 3.2, Font Awesome 4.7, jQuery 1.11, Lato) load from CDNs. Nothing is vendored.
+- No frameworks, icon fonts or scripts of our own (Bootstrap, jQuery and Font Awesome were removed in the 2026-12 redesign). The only third-party resources are the Inter font from Google Fonts and the StatCounter snippet.
 
-Each page is a single-page layout with the sections `about` (profile), `work-experience`, `skills` (grouped by category, no level bars), `certifications`, `education` and `community`. A floating nav built from those anchors uses the small inline script at the top of each page. The pages carry schema.org microdata (`itemscope`/`itemprop`).
+Each page is a single-page layout with the sections `about` (profile), `work-experience`, `skills` (grouped by category, no level bars), `certifications`, `education` and `community`. The sticky header links to those anchors and to the other language. Page structure: `header.site-header`, then `main` with `.hero`, then one `section.section` per id. Jobs and education use `article.entry` (dates in `.entry-dates`, content in `.entry-body`, `.bullets`, `.stack` with one `span.s` per technology); skills are a `dl.skills`; impact figures are `ul.impact`. The pages carry schema.org microdata (`itemscope`/`itemprop`).
 
 ## Things to know when editing
 
@@ -28,5 +28,6 @@ Each page is a single-page layout with the sections `about` (profile), `work-exp
 - **The CV (`files/FelixPrado_CV_en.pdf`) is the main reference for content, not gospel.** Keep job titles, dates and figures consistent with it by default, but the owner has said the site may deviate when something reads better or is more accurate; suggest improvements to the CV wording too. Known deviation: the site says **4 engineers led** (profile stat and Mindcurv bullet "team of 4 engineers") where the PDF still says 6; the PDF cannot be edited in place (ReportLab output, source script not in the repo), so it needs regenerating. When the site and the CV differ, point it out so the PDF can be updated.
 - The impact figures (`.impact`) belong to the Mindcurv entry, not to the profile: they are results of that role. Keep them there in both languages.
 - **CV PDF is generated**: the source is `_cv/build_cv.py` (see `_cv/README.md`). To change the CV, edit that script and regenerate `files/FelixPrado_CV_en.pdf`, then keep website figures and wording in sync. The `_cv/` folder is not published by GitHub Pages. `files/cv-generator.zip` is only a local transfer copy and is git-ignored.
-- Entries use emoji as inline decoration, for example the education flags and degree icons. Follow that style when adding entries.
+- Entries use emoji as inline decoration, for example the education flags and degree icons. Follow that style when adding entries, but keep it light: the design is meant to feel calm (the stack line and section headings carry no emoji).
+- **Design intent: minimalism, serenity, clarity.** One accent colour, generous spacing, no boxes or badges (the only pill is the "In progress" tag). Keep the tagline in two deliberate lines and keep each stack item unbreakable so lines never wrap awkwardly. Check changes in light and dark mode and at ~500 px width.
 - The git log shows content-only commits with short conventional-style messages (`feat:`, `ops:`).
