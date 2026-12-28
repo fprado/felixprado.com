@@ -114,7 +114,7 @@ def metrics():
     return wrap
 
 def skills_block():
-    rows = [("platform:", "Kubernetes (CKAD certified) · KEDA · Helm · Kustomize · ArgoCD (GitOps) · Docker · golden paths · self-service"),
+    rows = [("platform:", "Kubernetes · Helm · Kustomize · ArgoCD (GitOps) · KEDA · Docker · golden paths · self-service"),
             ("ci/cd:", "GitLab CI · GitHub Actions · Jenkins · Concourse · Azure DevOps · SAST · secret detection · image scanning"),
             ("infra:", "Terraform / OpenTofu · GCP · AWS · Azure · Linux"),
             ("observability:", "Prometheus · Grafana · OpenTelemetry · logging · SLOs"),
