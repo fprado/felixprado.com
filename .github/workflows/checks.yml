@@ -46,7 +46,7 @@ jobs:
         with:
           args: >-
             --no-progress --max-retries 2 --timeout 20
-            --exclude 'linkedin\.com' --exclude 'statcounter\.com'
+            --exclude 'linkedin\.com'
             --exclude 'felixprado\.com/files/' --exclude 'felixprado\.com/images/'
             --exclude '^https://felixprado\.com/(es/)?$'
             index.html es/index.html

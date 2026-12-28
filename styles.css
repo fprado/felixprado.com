@@ -504,10 +504,6 @@ h1 {
   color: var(--muted);
 }
 
-.statcounter {
-  display: none;
-}
-
 /* ---------- small screens ---------- */
 
 @media (max-width: 40rem) {
