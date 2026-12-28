@@ -10,7 +10,7 @@
   --on-accent: #ffffff;
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
-  --measure: 54rem;
+  --measure: 60rem;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -33,6 +33,12 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+}
+
+@media (min-width: 100rem) {
+  html {
+    font-size: 106.25%;
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -278,12 +284,20 @@ h1 {
   text-transform: uppercase;
 }
 
-.prose p + p {
-  margin-top: 1rem;
+.prose p {
+  margin-bottom: 1rem;
+  break-inside: avoid;
 }
 
-.prose {
-  max-width: 42rem;
+.prose p:last-child {
+  margin-bottom: 0;
+}
+
+@media (min-width: 52rem) {
+  .prose {
+    columns: 2;
+    column-gap: 3rem;
+  }
 }
 
 /* ---------- experience & education ---------- */
