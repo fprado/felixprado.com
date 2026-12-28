@@ -211,9 +211,8 @@ s = []
 s += section("profile", 1)
 s.append(Paragraph(
     "Platform Engineer and Team Lead with 10+ years across software engineering and infrastructure. "
-    "I build internal platforms and golden paths that remove friction for developers, and I lead the people who run them. "
-    "Former backend developer (Java/Kotlin), so I design platforms from the developer’s side of the table. "
-    "Servant-leadership style, strong at turning strategy into working systems across distributed teams. "
+    "I build internal platforms and golden paths that remove friction for developers, designing them from the developer’s side of the table as a former backend developer (Java/Kotlin). "
+    "I lead as a servant leader: I coach engineers, co-design career paths, help hire and grow teams, and keep remote, distributed teams autonomous and engaged. "
     "Currently applying generative AI and agents to platform and developer workflows.", body))
 s += section("skills", 2)
 s.append(skills_block())
