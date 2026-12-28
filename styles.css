@@ -704,3 +704,28 @@ body {
     page-break-before: always;
   }
 }
+
+.impact {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 20px 0 0;
+  padding: 0;
+}
+
+.impact li {
+  flex: 1 1 130px;
+  padding: 0 15px 10px 0;
+}
+
+.impact strong {
+  display: block;
+  font-size: 2em;
+  line-height: 1.1;
+  color: #357ebd;
+}
+
+.impact span {
+  display: block;
+  font-size: 0.85em;
+  color: #707070;
+}
