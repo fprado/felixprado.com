@@ -295,6 +295,11 @@ h1 {
     columns: 2;
     column-gap: 3rem;
   }
+
+  .prose .focus {
+    column-span: all;
+    margin-top: 1.5rem;
+  }
 }
 
 /* ---------- experience & education ---------- */
