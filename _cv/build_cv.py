@@ -217,7 +217,7 @@ s.append(Paragraph(
 s += section("skills", 2)
 s.append(skills_block())
 s += section("experience", 3)
-s += entry("Platform Engineer &amp; Team Lead", "Apr 2022 → now",
+s += entry("Platform Engineer &amp; Team Lead", "Mar 2022 → now",
     "Mindcurv · Acquired by Accenture Song in 2025<br/>Remote · Client: major German DIY retailer",
     ["Lead a <b>team of 4 engineers</b> (DevOps, infrastructure, development) running the delivery platform of an e-commerce system with <b>50+ microservices on Kubernetes</b>.",
      "Created standardized <b>CI/CD and DevSecOps pipelines, adopted and still used by 12+ teams</b>; through continuous improvement, execution times have dropped by <b>more than 50%</b>.",
