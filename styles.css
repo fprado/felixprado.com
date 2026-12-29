@@ -69,6 +69,7 @@ body {
 h1,
 h2,
 h3,
+h4,
 p,
 ul,
 dl,
@@ -508,6 +509,154 @@ h1 {
   color: var(--muted);
 }
 
+/* ---------- highlights inside the current role ---------- */
+
+.work-label {
+  margin-top: 1.75rem;
+  color: var(--muted);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.mini-case {
+  margin-top: 1.1rem;
+}
+
+.case-title {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.flow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0;
+  margin: 1rem 0 0;
+  padding: 0;
+  color: var(--muted);
+  font: 400 0.8rem/1.6 var(--mono);
+  list-style: none;
+}
+
+.flow li:not(:last-child)::after {
+  margin: 0 0.6rem;
+  color: var(--accent);
+  content: "\2192";
+}
+
+.flow + .flow {
+  margin-top: 0.4rem;
+}
+
+.case-points {
+  margin-top: 1.5rem;
+}
+
+.case-points h4 {
+  margin-top: 1.4rem;
+  color: var(--muted);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.case-points > h4:first-child {
+  margin-top: 0;
+}
+
+.case-points p {
+  margin-top: 0.4rem;
+}
+
+.case-points p + p,
+.case-points .bullets + p {
+  margin-top: 0.8rem;
+}
+
+.case-points .bullets {
+  margin-top: 0.6rem;
+}
+
+.case-sum {
+  margin-top: 0.35rem;
+}
+
+.story,
+.earlier {
+  margin-top: 0.8rem;
+}
+
+.story > summary,
+.earlier > summary {
+  display: inline-block;
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+
+.story > summary::-webkit-details-marker,
+.earlier > summary::-webkit-details-marker {
+  display: none;
+}
+
+.story > summary::before,
+.earlier > summary::before {
+  display: inline-block;
+  width: 1.1rem;
+  content: "+";
+}
+
+.story[open] > summary::before,
+.earlier[open] > summary::before {
+  content: "\2212";
+}
+
+.story > summary:hover,
+.earlier > summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.story > summary:focus-visible,
+.earlier > summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.story[open] > summary,
+.earlier[open] > summary {
+  margin-bottom: 0.4rem;
+}
+
+.earlier {
+  margin-top: 0;
+  margin-left: 10.5rem;
+}
+
+.earlier > summary span {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.earlier[open] {
+  margin-left: 0;
+}
+
+.earlier[open] > summary {
+  margin-left: 10.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.case code {
+  font: 0.88em var(--mono);
+}
+
 /* ---------- small screens ---------- */
 
 @media (max-width: 40rem) {
@@ -537,6 +686,11 @@ h1 {
 
   .entry {
     grid-template-columns: 1fr;
+  }
+
+  .earlier,
+  .earlier[open] > summary {
+    margin-left: 0;
   }
 
   .entry-dates {

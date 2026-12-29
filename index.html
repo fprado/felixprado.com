@@ -24,7 +24,7 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
     <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/styles.css">
   </head>
   <body itemscope itemtype="https://schema.org/Person">
     <a class="skip" href="#main">Skip to content</a>
@@ -33,18 +33,18 @@
         <a class="nav-name" href="#top">Félix Prado</a>
         <ul class="nav-links" aria-label="Main navigation">
         <li><a href="#about">Profile</a></li>
-        <li><a href="#work-experience">Experience</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#work-experience">Experience</a></li>
         <li><a href="#certifications">Certifications</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#community">Community</a></li>
         </ul>
-        <a class="lang" href="./es/" hreflang="es" lang="es">Español</a>
+        <a class="lang" href="/es/" hreflang="es" lang="es">Español</a>
       </div>
     </header>
     <main id="main" class="wrap">
       <section class="hero" id="top">
-        <img class="avatar" src="images/felixprado.jpg" alt="Félix Prado" width="112" height="112" itemprop="image">
+        <img class="avatar" src="/images/felixprado.jpg" alt="Félix Prado" width="112" height="112" itemprop="image">
         <div class="hero-text">
           <h1 itemprop="name">Félix Prado</h1>
           <p class="role" itemprop="jobTitle">Platform &amp; DevOps Engineer · Team Lead</p>
@@ -71,90 +71,6 @@
         <p>People are the other half of my work. I lead as a <b>servant leader</b>: I coach engineers in their careers, co-design career paths, help hire and grow teams, and stay close to what each person needs. I have led and coached engineers in remote, distributed teams (Scrum, Kanban, Management 3.0), creating the conditions for teams to work autonomously and stay engaged.</p>
         <p class="focus">I am currently very focused on applying generative AI, agents and spec-driven development (SDD) in development teams.</p>
         </div>
-      </section>
-
-      <section class="section" id="work-experience">
-        <h2>Work Experience</h2>
-        <article class="entry">
-          <p class="entry-dates">Mar&nbsp;2022 → <br>Currently</p>
-          <div class="entry-body">
-            <h3 class="entry-title">Platform Engineer &amp; Team Lead</h3>
-            <p class="entry-org">Mindcurv <span class="note">(Acquired by Accenture Song in 2025)</span></p>
-            <p class="entry-meta">Remote</p>
-            <ul class="impact" aria-label="Key results">
-              <li><strong>12+</strong><span>teams on the pipelines I built</span></li>
-              <li><strong>40+</strong><span>releases of the shared pipeline since 2024</span></li>
-              <li><strong>50+</strong><span>microservices on Kubernetes</span></li>
-              <li><strong>4</strong><span>engineers led</span></li>
-            </ul>
-            <ul class="bullets">
-              <li>Lead a <strong>team of 4 engineers</strong> (DevOps, infrastructure, development) running the delivery platform of an e-commerce system for a major German DIY retailer, with <strong>50+ microservices on Kubernetes</strong>.</li>
-              <li>Created standardized <strong>CI/CD and DevSecOps pipelines, adopted and still used by 12+ teams</strong>; execution times have been reduced progressively through caching, parallel jobs and incremental checks.</li>
-              <li>Pipeline scope: build and versioning (Maven, Gradle, Node), SAST, secret detection, dependency and container-image scanning, unit and E2E testing.</li>
-              <li>Built <strong>golden paths</strong>: standardized Dockerization, Helm/Kustomize packaging and GitOps delivery with ArgoCD, so teams ship autonomously without deep platform knowledge.</li>
-              <li>With my team, defined Kafka SLIs and built the Java and Node libraries that applications integrate to report them. As part of the golden paths, created an <strong>AI agent skill</strong> that analyses each application's Spring Boot version and Kafka setup to reduce adoption time.</li>
-              <li>Observability with Prometheus and Grafana, API management with Anypoint Flex Gateway, Kubernetes optimization and support.</li>
-              <li>Mentor engineers and run DevOps workshops on pipelines, Kubernetes and delivery practices.</li>
-            </ul>
-            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">Kubernetes</span> <span class="s">Helm</span> <span class="s">Kustomize</span> <span class="s">ArgoCD</span> <span class="s">GitLab CI</span> <span class="s">GitHub Actions</span> <span class="s">Terraform</span> <span class="s">GCP</span> <span class="s">AWS</span> <span class="s">Prometheus</span> <span class="s">Grafana</span> <span class="s">Keycloak</span></p>
-          </div>
-        </article>
-        <article class="entry">
-          <p class="entry-dates">Jun&nbsp;2021 → <br>Mar&nbsp;2022</p>
-          <div class="entry-body">
-            <h3 class="entry-title">Senior Software Engineer</h3>
-            <p class="entry-org">Solera</p>
-            <p class="entry-meta">Sevilla, Spain</p>
-            <ul class="bullets">
-              <li>Backend architecture of <strong>12+ microservices</strong> providing data to several insurance tools and to mobile applications for a well-known truck manufacturer.</li>
-              <li>Small team of two backend developers: built new features, maintained and fixed existing components, and improved monitoring across the software.</li>
-              <li>Co-led the migration of the services from PCF to <strong>Kubernetes on VMware Tanzu</strong>, adapting pipelines and configuration with Concourse.</li>
-            </ul>
-            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">Java</span> <span class="s">Spring Boot</span> <span class="s">MySQL</span> <span class="s">MongoDB</span> <span class="s">Docker</span> <span class="s">Kubernetes</span> <span class="s">Concourse</span></p>
-          </div>
-        </article>
-        <article class="entry">
-          <p class="entry-dates">Oct&nbsp;2016 → <br>May&nbsp;2021</p>
-          <div class="entry-body">
-            <h3 class="entry-title">Senior Software Engineer &amp; Unit Lead</h3>
-            <p class="entry-org">Novatec</p>
-            <p class="entry-meta">Granada, Spain</p>
-            <ul class="bullets">
-              <li>Part of a major automotive project: development, deployment, monitoring and maintenance of components and applications on a <strong>microservices architecture</strong>.</li>
-              <li>Full software lifecycle, from requirements to DevOps operations, in distributed Scrum and Kanban teams, with regular travel to Stuttgart.</li>
-              <li>As <strong>Unit Lead</strong>: bridge between the company and a group of engineers, with career coaching, co-design of career paths, salary-raise budget and follow-up of their needs.</li>
-              <li>Recruitment: assessed candidates and improved the interview process.</li>
-            </ul>
-            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">Java</span> <span class="s">Kotlin</span> <span class="s">Spring Boot</span> <span class="s">PostgreSQL</span> <span class="s">DB2</span> <span class="s">Docker</span> <span class="s">Kubernetes</span> <span class="s">Jenkins</span> <span class="s">Azure DevOps</span> <span class="s">Ansible</span></p>
-          </div>
-        </article>
-        <article class="entry">
-          <p class="entry-dates">Jul&nbsp;2013 → <br>Sep&nbsp;2016</p>
-          <div class="entry-body">
-            <h3 class="entry-title">Software Developer &amp; Scrum Master</h3>
-            <p class="entry-org">Ericsson</p>
-            <p class="entry-meta">Málaga, Spain</p>
-            <ul class="bullets">
-              <li>Development, analysis, testing and debugging of <strong>SON-OM</strong>, a multi-vendor (Ericsson, NSN, Huawei, Alcatel-Lucent) network management system for automatic optimization of GSM, WCDMA and LTE radio networks.</li>
-              <li>Scrum Master for one team: prepared and moderated the ceremonies and acted as interface with other teams, the Product Owner and the Agile Manager.</li>
-            </ul>
-            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">Java</span> <span class="s">Maven</span> <span class="s">MySQL</span> <span class="s">XML</span> <span class="s">GWT</span> <span class="s">Jenkins</span> <span class="s">Git</span> <span class="s">SVN</span> <span class="s">JIRA</span></p>
-          </div>
-        </article>
-        <article class="entry">
-          <p class="entry-dates">Oct&nbsp;2012 → <br>Jul&nbsp;2013</p>
-          <div class="entry-body">
-            <h3 class="entry-title">Research Assistant</h3>
-            <p class="entry-org">University of Málaga</p>
-            <p class="entry-meta">Málaga, Spain</p>
-            <ul class="bullets">
-              <li><strong>RESCUE project:</strong> research on software architecture for the Internet of Things, with Web Services (WS-*) and Service-Oriented Architecture.</li>
-              <li>Orchestration of services over heterogeneous devices (motes, Raspberry Pi, .NET Gadgeteer).</li>
-              <li>Talk “Behaviour-Aware Compositions of Things using DPWS” at the Workshop on (Embedded) Web Services, Rostock, Germany.</li>
-            </ul>
-            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">DPWS</span> <span class="s">Web Services</span> <span class="s">Raspberry Pi</span> <span class="s">.NET Gadgeteer</span></p>
-          </div>
-        </article>
       </section>
 
       <section class="section" id="skills">
@@ -242,6 +158,115 @@
           </ul></dd>
         </div>
         </dl>
+      </section>
+
+      <section class="section" id="work-experience">
+        <h2>Work Experience</h2>
+        <article class="entry">
+          <p class="entry-dates">Mar&nbsp;2022 → <br>Currently</p>
+          <div class="entry-body">
+            <h3 class="entry-title">Platform Engineer &amp; Team Lead</h3>
+            <p class="entry-org">Mindcurv <span class="note">(Acquired by Accenture Song in 2025)</span></p>
+            <p class="entry-meta">Remote</p>
+            <ul class="impact" aria-label="Key results">
+              <li><strong>12+</strong><span>teams on the pipelines I built</span></li>
+              <li><strong>40+</strong><span>releases of the shared pipeline since 2024</span></li>
+              <li><strong>50+</strong><span>microservices on Kubernetes</span></li>
+              <li><strong>4</strong><span>engineers led</span></li>
+            </ul>
+            <ul class="bullets">
+              <li>Lead a <strong>team of 4 engineers</strong> (DevOps, infrastructure, development) running the delivery platform of an e-commerce system for a major German DIY retailer, with <strong>50+ microservices on Kubernetes</strong>.</li>
+            </ul>
+            <p class="work-label">Highlights</p>
+            <div class="work-cases">
+            <div class="mini-case">
+              <h4 class="case-title">One pipeline instead of many</h4>
+              <p class="case-sum">Versioned GitLab CI/CD components that give every team build, security scanning and GitOps deployment with a single include. Around 90 repositories, 13 domain teams.</p>
+              <details class="story"><summary>Read the story</summary>
+            <div class="case-points"><ol class="flow" aria-label="Pipeline stages"><li>Build</li><li>Test</li><li>Scan</li><li>Version</li><li>Image</li><li>Deploy</li></ol><h4>Context</h4><p>We were starting a platform from scratch, and every team and microservice was going to need a CI/CD pipeline. Instead of letting each team build its own, I designed one.</p><h4>What I did</h4><p>I designed the pipeline as a set of <strong>GitLab CI/CD components</strong>. Each step lives in its own repository, with its own tests and releases, so a team can adopt a single step without taking the rest. A thin, versioned pipeline composes them: a team adds one <code>include</code> and a few inputs, and gets the whole path to production.</p><ul class="bullets"><li><strong>Builds:</strong> Java with Maven or Gradle, and Node, with unit tests and coverage reporting.</li><li><strong>Quality and security:</strong> static analysis and scanning of code, secrets, dependencies and container images.</li><li><strong>Release:</strong> semantic versioning, image build and GitOps deployment.</li><li><strong>Visibility:</strong> the pipeline measures its own execution times and publishes them to dashboards.</li></ul><p>Security and quality gates block by default; mutation and end-to-end tests are advisory so they never stop a release. Retries apply only to infrastructure failures, because re-running a versioning or deploy step is not safe.</p><h4>Result</h4><p>Many developers are not experts in CI/CD or automation, and for them this meant real time saved and less to maintain. Legacy services, even from outside the original project, later adopted it once they saw the benefits. Around 90 repositories run on it, across 13 domain teams, with 40+ releases so far, so a fix reaches everyone on the next run. One lesson: a large pipeline hit GitLab's 150 nested-include limit, and we restructured the deploy jobs to stay under it.</p></div>
+            </details>
+            </div>
+            <div class="mini-case">
+              <h4 class="case-title">Golden paths as a product: the blueprint</h4>
+              <p class="case-sum">A reference service, then a generator, then a Backstage template: a Dockerfile, a values file and a short include take a team to production. 80+ services.</p>
+              <details class="story"><summary>Read the story</summary>
+            <div class="case-points"><ol class="flow" aria-label="Golden path"><li>Dockerfile + values + include</li><li>Pipeline</li><li>Helm + Kustomize</li><li>GitOps repo</li><li>Argo CD</li><li>dev · stage · prod</li></ol><ol class="flow" aria-label="How the blueprint evolved"><li>Sample service to clone</li><li>Generator with web form</li><li>Backstage template</li></ol><h4>Problem</h4><p>Getting a service to production required deep platform knowledge, and copied pipelines and manifests drifted apart.</p><h4>The blueprint</h4><p>A reference Spring Boot service with everything a team needs, already wired in:</p><ul class="bullets"><li>the pipeline include, a secure Dockerfile and per-environment Helm values;</li><li>GitOps deployment through Argo CD;</li><li>the <strong>API gateway configuration as code</strong>, deployed by the same pipeline;</li><li>observability: dashboards, metrics and tracing.</li></ul><p>On top of that, it offers optional Spring Boot features that each team chooses whether to use: Kafka with its SLO instrumentation, contract testing with Pact, and API code generation from the specifications.</p><h4>How it works</h4><p>A team writes a Dockerfile, a values file and a short include. A shared Helm chart, used only as a template, enforces secure defaults (non-root, read-only filesystem, no plain Secrets). CI renders it, then applies a <strong>Kustomize layer</strong> that lives in a folder of each team's own repository, so teams can patch and customise what the platform generates without forking it. The result is committed to a GitOps repository, and Argo CD applies it with an explicit sync and a health check. The same image tag is promoted through dev, stage and prod, and each merge request gets a preview environment that cleans itself up.</p><h4>How it reaches teams</h4><p>It started as a sample service to clone, became a generator with a web form, and is now a Backstage template that also creates the GitLab repository. The sample service is regenerated from the template on every merge, so the template is continuously tested.</p><h4>Result</h4><p>80+ services deploy this way across three environments.</p></div>
+            </details>
+            </div>
+            <div class="mini-case">
+              <h4 class="case-title">Making failures visible with SLOs</h4>
+              <p class="case-sum">HTTP SLOs computed from logs and Kafka SLOs from instrumentation, plus the Terraform module that creates them. About 15 services with Kafka SLOs.</p>
+              <details class="story"><summary>Read the story</summary>
+            <div class="case-points"><ol class="flow" aria-label="Signal path"><li>Application</li><li>Metrics</li><li>SLOs</li><li>Burn-rate alerts</li></ol><h4>Problem</h4><p>Services need service-level objectives to know when users are affected, and Kafka's failures are silent: a consumer hours behind, or every message in the dead-letter queue. Message lag on its own says nothing, because 10,000 messages can mean seconds or days.</p><h4>HTTP first</h4><p>With my team I implemented the HTTP availability and latency SLOs. They are computed from access logs, so applications need no instrumentation, and the whole thing is one Terraform resource per service.</p><h4>Kafka</h4><p>Asynchronous traffic can't be read from logs, so we instrumented it. We defined three objectives per service: publish success, processing yield and consumer-lag compliance, each owned by one team. We chose lag in time over end-to-end freshness because a consumer team can only own what it controls, and we excluded poison pills so a producer's bad data does not penalise the consumer. A Spring Boot starter and a Node wrapper expose identical metrics.</p><h4>The module</h4><p>We also built the Terraform module that creates the SLOs and their burn-rate alerts, so adopting it means a few lines of configuration.</p><h4>Result</h4><p>About 15 services have the Kafka SLOs in their infrastructure code. We documented the weak spots as well: skipped failures can look like successes, and quiet topics can hide a stuck consumer.</p></div>
+            </details>
+            </div>
+            </div>
+            <ul class="bullets">
+              <li>As part of the golden paths, created an <strong>AI agent skill</strong> that analyses each application's Spring Boot version and Kafka setup to reduce adoption time.</li>
+              <li>Observability with Prometheus and Grafana, API management with Anypoint Flex Gateway, Kubernetes optimization and support.</li>
+              <li>Mentor engineers and run DevOps workshops on pipelines, Kubernetes and delivery practices.</li>
+            </ul>
+            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">Kubernetes</span> <span class="s">Helm</span> <span class="s">Kustomize</span> <span class="s">ArgoCD</span> <span class="s">GitLab CI</span> <span class="s">GitHub Actions</span> <span class="s">Terraform</span> <span class="s">GCP</span> <span class="s">AWS</span> <span class="s">Prometheus</span> <span class="s">Grafana</span> <span class="s">Keycloak</span></p>
+          </div>
+        </article>
+        <details class="earlier"><summary>Earlier roles <span>· Solera, Novatec, Ericsson, University of Málaga</span></summary>
+        <article class="entry">
+          <p class="entry-dates">Jun&nbsp;2021 → <br>Mar&nbsp;2022</p>
+          <div class="entry-body">
+            <h3 class="entry-title">Senior Software Engineer</h3>
+            <p class="entry-org">Solera</p>
+            <p class="entry-meta">Sevilla, Spain</p>
+            <ul class="bullets">
+              <li>Backend architecture of <strong>12+ microservices</strong> providing data to several insurance tools and to mobile applications for a well-known truck manufacturer.</li>
+              <li>Small team of two backend developers: built new features, maintained and fixed existing components, and improved monitoring across the software.</li>
+              <li>Co-led the migration of the services from PCF to <strong>Kubernetes on VMware Tanzu</strong>, adapting pipelines and configuration with Concourse.</li>
+            </ul>
+            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">Java</span> <span class="s">Spring Boot</span> <span class="s">MySQL</span> <span class="s">MongoDB</span> <span class="s">Docker</span> <span class="s">Kubernetes</span> <span class="s">Concourse</span></p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-dates">Oct&nbsp;2016 → <br>May&nbsp;2021</p>
+          <div class="entry-body">
+            <h3 class="entry-title">Senior Software Engineer &amp; Unit Lead</h3>
+            <p class="entry-org">Novatec</p>
+            <p class="entry-meta">Granada, Spain</p>
+            <ul class="bullets">
+              <li>Part of a major automotive project: development, deployment, monitoring and maintenance of components and applications on a <strong>microservices architecture</strong>.</li>
+              <li>Full software lifecycle, from requirements to DevOps operations, in distributed Scrum and Kanban teams, with regular travel to Stuttgart.</li>
+              <li>As <strong>Unit Lead</strong>: bridge between the company and a group of engineers, with career coaching, co-design of career paths, salary-raise budget and follow-up of their needs.</li>
+              <li>Recruitment: assessed candidates and improved the interview process.</li>
+            </ul>
+            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">Java</span> <span class="s">Kotlin</span> <span class="s">Spring Boot</span> <span class="s">PostgreSQL</span> <span class="s">DB2</span> <span class="s">Docker</span> <span class="s">Kubernetes</span> <span class="s">Jenkins</span> <span class="s">Azure DevOps</span> <span class="s">Ansible</span></p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-dates">Jul&nbsp;2013 → <br>Sep&nbsp;2016</p>
+          <div class="entry-body">
+            <h3 class="entry-title">Software Developer &amp; Scrum Master</h3>
+            <p class="entry-org">Ericsson</p>
+            <p class="entry-meta">Málaga, Spain</p>
+            <ul class="bullets">
+              <li>Development, analysis, testing and debugging of <strong>SON-OM</strong>, a multi-vendor (Ericsson, NSN, Huawei, Alcatel-Lucent) network management system for automatic optimization of GSM, WCDMA and LTE radio networks.</li>
+              <li>Scrum Master for one team: prepared and moderated the ceremonies and acted as interface with other teams, the Product Owner and the Agile Manager.</li>
+            </ul>
+            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">Java</span> <span class="s">Maven</span> <span class="s">MySQL</span> <span class="s">XML</span> <span class="s">GWT</span> <span class="s">Jenkins</span> <span class="s">Git</span> <span class="s">SVN</span> <span class="s">JIRA</span></p>
+          </div>
+        </article>
+        <article class="entry">
+          <p class="entry-dates">Oct&nbsp;2012 → <br>Jul&nbsp;2013</p>
+          <div class="entry-body">
+            <h3 class="entry-title">Research Assistant</h3>
+            <p class="entry-org">University of Málaga</p>
+            <p class="entry-meta">Málaga, Spain</p>
+            <ul class="bullets">
+              <li><strong>RESCUE project:</strong> research on software architecture for the Internet of Things, with Web Services (WS-*) and Service-Oriented Architecture.</li>
+              <li>Orchestration of services over heterogeneous devices (motes, Raspberry Pi, .NET Gadgeteer).</li>
+              <li>Talk “Behaviour-Aware Compositions of Things using DPWS” at the Workshop on (Embedded) Web Services, Rostock, Germany.</li>
+            </ul>
+            <p class="stack"><span class="stack-label">Stack:</span> <span class="s">DPWS</span> <span class="s">Web Services</span> <span class="s">Raspberry Pi</span> <span class="s">.NET Gadgeteer</span></p>
+          </div>
+        </article>
+        </details>
       </section>
 
       <section class="section" id="certifications">
