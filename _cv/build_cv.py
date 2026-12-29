@@ -153,7 +153,7 @@ def footer_and_bg(c, doc):
         c.setFillColor(ACC); c.setFont("M-B", 11.5)
         c.drawString(LM+6, PH-2.8*cm, "> Platform & DevOps Engineer · Team Lead")
         c.setFillColor(colors.HexColor("#B8C2CC")); c.setFont("C", 10)
-        c.drawString(LM+6, PH-3.4*cm, "Developer Experience · Kubernetes & GitOps · DevSecOps · AI agents for developer workflows")
+        c.drawString(LM+6, PH-3.4*cm, "Developer Experience · Kubernetes & GitOps · DevSecOps · Agentic Engineering")
         c.setFont("M", 7.8); c.setFillColor(colors.HexColor("#8FA0B0"))
         from reportlab.pdfbase.pdfmetrics import stringWidth
         ICON = colors.HexColor("#2DD4A7")
