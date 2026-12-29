@@ -218,8 +218,8 @@ s += section("skills", 2)
 s.append(skills_block())
 s += section("experience", 3)
 s += entry("Platform Engineer &amp; Team Lead", "Mar 2022 → now",
-    "Mindcurv · Acquired by Accenture Song in 2025<br/>Remote · Client: major German DIY retailer",
-    ["Lead a <b>team of 4 engineers</b> (DevOps, infrastructure, development) running the delivery platform of an e-commerce system with <b>50+ microservices on Kubernetes</b>.",
+    "Mindcurv <font size=\"7\">(Acquired by Accenture Song in 2025)</font><br/>Remote",
+    ["Lead a <b>team of 4 engineers</b> (DevOps, infra, dev) running the delivery platform of a major German DIY retailer’s e-commerce, with <b>50+ microservices on Kubernetes</b>.",
      "Created standardized <b>CI/CD and DevSecOps pipelines, adopted and still used by 12+ teams</b>; through continuous improvement, execution times have dropped by <b>more than 50%</b>.",
      "Pipeline scope: build and versioning (Maven, Gradle, Node), SAST, secret detection, dependency and container-image scanning, unit, E2E and contract testing (PACT).",
      "Built <b>golden paths</b>: standardized Dockerization, Helm/Kustomize packaging and GitOps delivery with ArgoCD, so teams ship autonomously without deep platform knowledge.",
@@ -235,7 +235,7 @@ s += entry("Senior Software Engineer", "Jun 2021 → Mar 2022", "Solera · Sevil
      "Small team of two backend developers: built new features, maintained and fixed existing components, and improved monitoring across the software.",
      "Co-led the migration of the services from PCF to <b>Kubernetes on VMware Tanzu</b>, adapting pipelines and configuration with Concourse."],
     "Java · Spring Boot · MySQL · MongoDB · Docker · Kubernetes · Concourse")
-s += entry("Senior Software Engineer &amp; Unit Lead", "Oct 2016 → May 2021", "Novatec · Granada, Spain · Automotive sector",
+s += entry("Senior Software Engineer &amp; Unit Lead", "Oct 2016 → May 2021", "Novatec · Granada, Spain",
     ["Part of a major automotive project: development, deployment, monitoring and maintenance of components and applications on a <b>microservices architecture</b>.",
      "Full software lifecycle, from requirements to DevOps operations, in distributed Scrum and Kanban teams, with regular travel to Stuttgart.",
      "As <b>Unit Lead</b>: bridge between the company and a group of engineers, with career coaching, co-design of career paths, salary-raise budget and follow-up of their needs.",
@@ -245,7 +245,7 @@ s += entry("Software Developer &amp; Scrum Master", "Jul 2013 → Sep 2016", "Er
     ["Development, analysis, testing and debugging of <b>SON-OM</b>, a multi-vendor (Ericsson, NSN, Huawei, Alcatel-Lucent) network management system for automatic optimization of GSM, WCDMA and LTE radio networks.",
      "Scrum Master for one team: prepared and moderated the ceremonies and acted as interface with other teams, the Product Owner and the Agile Manager."],
     "Java · Maven · MySQL · XML · GWT · Jenkins · Git · SVN · JIRA")
-s += entry("Research Assistant", "Oct 2012 → Jul 2013", "Software Engineering Research Group, University of Málaga",
+s += entry("Research Assistant", "Oct 2012 → Jul 2013", "University of Málaga · Málaga, Spain",
     ["<b>RESCUE project:</b> research on software architecture for the Internet of Things, with Web Services (WS-*) and Service Oriented Architecture.",
      "Orchestration of services over heterogeneous devices (motes, Raspberry Pi, .NET Gadgeteer)."])
 
