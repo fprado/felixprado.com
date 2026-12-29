@@ -14,7 +14,7 @@ Open <http://localhost:8000>. Use a server rather than `file://`, because the En
 
 | Path | What it is |
 |---|---|
-| `index.html` | English page |
+| `index.html` | English page: profile, skills, experience (with three highlighted stories), certifications, education, community |
 | `es/index.html` | Spanish page, a separate hand-written copy that mirrors the English one |
 | `styles.css` | The only stylesheet, shared by both pages, with an automatic dark palette |
 | `fonts/` | Self-hosted Inter (latin subset) |
@@ -26,7 +26,7 @@ Open <http://localhost:8000>. Use a server rather than `file://`, because the En
 
 ## Keep both languages aligned
 
-Every change to content, structure, links, metadata or styling hooks goes into `index.html` and `es/index.html` in the same commit. They must keep the same section ids and the same number of entries and chips. CI checks this.
+Every change to content, structure, links, metadata or styling hooks goes into both `index.html` and `es/index.html` in the same commit. They must keep the same section ids and the same number of entries and chips. CI checks this.
 
 ## The CV PDF
 
