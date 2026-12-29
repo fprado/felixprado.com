@@ -14,7 +14,7 @@ Open <http://localhost:8000>. Use a server rather than `file://`, because the En
 
 | Path | What it is |
 |---|---|
-| `index.html` | English page: profile, skills, experience (with three highlighted stories), certifications, education, community, contact |
+| `index.html` | English page: profile, skills, experience (with three highlighted stories), certifications, education, beyond work, contact |
 | `es/index.html` | Spanish page, a separate hand-written copy that mirrors the English one |
 | `styles.css` | The only stylesheet, shared by both pages, with an automatic dark palette |
 | `fonts/` | Self-hosted Inter (latin subset) |
