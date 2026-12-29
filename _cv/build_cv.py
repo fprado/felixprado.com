@@ -191,7 +191,7 @@ def footer_and_bg(c, doc):
         y2 = PH-4.7*cm
         ic_pin(LM+6, y2-0.4)
         c.setFillColor(colors.HexColor("#8FA0B0")); c.setFont("M", 7.8)
-        c.drawString(LM+6+14, y2, "Sevilla, Spain")
+        c.drawString(LM+6+14, y2, "Seville, Spain")
     else:
         c.setFillColor(BG); c.rect(0, PH-0.55*cm, PW, 0.55*cm, stroke=0, fill=1)
         c.setFillColor(ACC); c.rect(0, PH-0.62*cm, PW, 0.07*cm, stroke=0, fill=1)
@@ -230,7 +230,7 @@ s += entry("Platform Engineer &amp; Team Lead", "Mar 2022 → now",
     stats=[("12+","teams on the pipelines I built"),("40+","releases of the shared pipeline since 2024"),
            ("50+","microservices on Kubernetes"),("4","engineers led")])
 s.append(PageBreak())
-s += entry("Senior Software Engineer", "Jun 2021 → Mar 2022", "Solera · Sevilla, Spain",
+s += entry("Senior Software Engineer", "Jun 2021 → Mar 2022", "Solera · Seville, Spain",
     ["Backend architecture of <b>12+ microservices</b> providing data to several insurance tools and to mobile applications for a well-known truck manufacturer.",
      "Small team of two backend developers: built new features, maintained and fixed existing components, and improved monitoring across the software.",
      "Co-led the migration of the services from PCF to <b>Kubernetes on VMware Tanzu</b>, adapting pipelines and configuration with Concourse."],
