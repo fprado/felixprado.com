@@ -115,11 +115,11 @@ def metrics():
 
 def skills_block():
     rows = [("platform:", "Kubernetes · Helm · Kustomize · ArgoCD (GitOps) · KEDA · Docker · golden paths · self-service"),
-            ("ci/cd:", "GitLab CI · GitHub Actions · Jenkins · Concourse · Azure DevOps · SAST · secret detection · image scanning"),
+            ("ci/cd:", "GitLab CI · GitHub Actions · Jenkins · Concourse · Azure DevOps · SAST"),
             ("infra:", "Terraform / OpenTofu · AWS · GCP · Azure · Linux"),
             ("observability:", "Prometheus · Grafana · OpenTelemetry · logging · SLOs"),
-            ("dev:", "Java · Kotlin · Spring Boot · Python · Go · Bash · REST / OpenAPI · event-driven architecture"),
-            ("ai:", "<b>Claude Certified</b> · AI agents · spec-driven development (SDD) · prompt engineering · daily use of Claude, ChatGPT, Gemini, Codex"),
+            ("dev:", "Java · Kotlin · Spring Boot · Python · Go · Bash · REST / OpenAPI"),
+            ("ai:", "<b>Claude Certified</b> · AI agents · spec-driven development (SDD) · prompt engineering · harness engineering"),
             ("leadership:", "Servant leadership · Management 3.0 · career-path design · mentoring · remote distributed teams · Scrum · Kanban"),
             ("certs:", "Certified Kubernetes Application Developer (CKAD) · Claude Certified Associate Foundation · Claude Certified Architect Foundation (in progress)"),
             ("languages:", "Spanish (native) · English C1 (Cambridge CAE) · Italian B2 · French A2 · German A1")]
