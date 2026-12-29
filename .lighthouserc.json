@@ -1,7 +1,10 @@
 {
   "ci": {
     "collect": {
-      "url": ["http://localhost:8080/", "http://localhost:8080/es/"],
+      "url": [
+        "http://localhost:8080/",
+        "http://localhost:8080/es/"
+      ],
       "numberOfRuns": 1,
       "settings": { "chromeFlags": "--no-sandbox" }
     },

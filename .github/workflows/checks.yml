@@ -24,16 +24,19 @@ jobs:
         run: |
           python3 - <<'PY'
           import re, sys
-          en = open("index.html", encoding="utf-8").read()
-          es = open("es/index.html", encoding="utf-8").read()
-          ids = lambda s: re.findall(r'\bid="([^"]+)"', s)
           ok = True
-          for name, f in [("ids", ids), ("<li>", lambda s: re.findall(r"<li\b", s)),
-                          ("<article>", lambda s: re.findall(r"<article\b", s)),
-                          ("chips", lambda s: re.findall(r'class="s"', s))]:
-              a, b = f(en), f(es)
-              if a != b if name == "ids" else len(a) != len(b):
-                  print(f"MISMATCH {name}: en={len(a)} es={len(b)}"); ok = False
+          for en_path, es_path in [("index.html", "es/index.html")]:
+              en = open(en_path, encoding="utf-8").read()
+              es = open(es_path, encoding="utf-8").read()
+              checks = [("ids", r'\bid="([^"]+)"'), ("<li>", r"<li\b"),
+                        ("<article>", r"<article\b"), ("chips", r'class="s"'),
+                        ("<details>", r"<details\b")]
+              for name, rx in checks:
+                  a, b = re.findall(rx, en), re.findall(rx, es)
+                  same = a == b if name == "ids" else len(a) == len(b)
+                  if not same:
+                      print(f"MISMATCH {en_path} vs {es_path}: {name}: en={len(a)} es={len(b)}")
+                      ok = False
           sys.exit(0 if ok else 1)
           PY
 
