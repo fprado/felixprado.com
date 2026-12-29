@@ -257,8 +257,8 @@ def edu1(d, bold, rest):
                            ("TOPPADDING",(0,0),(-1,-1),0),("BOTTOMPADDING",(0,0),(-1,-1),6),
                            ("VALIGN",(0,0),(-1,-1),"TOP"),("TOPPADDING",(0,0),(0,0),2)]))
     return t
-s.append(edu("2010 → 2012", "M.Sc. Computer Engineering", "Politecnico di Milano · T.I.M.E. double degree, English track · thesis on HTTP-CoAP for IoT"))
-s.append(edu("2005 → 2010", "Telecommunication Engineering (Telematics)", "University of Seville · exchange year at Polytechnic University of Valencia"))
+s.append(edu("2010 → 2012", "M.Sc. Computer Engineering", "Politecnico di Milano (Italy) · T.I.M.E. double degree, English track · thesis on HTTP-CoAP for IoT"))
+s.append(edu("2005 → 2010", "Telecommunication Engineering (Telematics)", "University of Seville (Spain) · exchange year at Polytechnic University of Valencia"))
 
 s += section("community · beyond work", 5)
 lang = Table([[Paragraph("community:", key), Paragraph("Promoter of Agile Granada (events, talks and workshops on Agile, Scrum, Management 3.0) · digital-skills volunteer, Andalucía Compromiso Digital", val)],
