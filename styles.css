@@ -347,6 +347,10 @@ h1 {
   color: var(--muted);
 }
 
+.entry-org .note {
+  font-size: 0.8rem;
+}
+
 .entry-meta {
   font-size: 0.9rem;
 }
