@@ -223,9 +223,31 @@ h1 {
 }
 
 .hero-meta {
-  margin-top: 1rem;
+  display: grid;
+  gap: 0.3rem;
+  margin: 1rem 0 0;
+  padding: 0;
   color: var(--muted);
   font-size: 0.9rem;
+  list-style: none;
+}
+
+.hero-meta li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.ic {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  margin-top: 0.2em;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .actions {
@@ -262,13 +284,23 @@ h1 {
 }
 
 .more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.5rem;
   margin-top: 1rem;
   color: var(--muted);
   font-size: 0.875rem;
 }
 
 .more a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
   color: var(--muted);
+}
+
+.more .ic {
+  margin-top: 0;
 }
 
 .more a:hover {
