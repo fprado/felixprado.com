@@ -222,6 +222,16 @@ h1 {
   line-height: 1.6;
 }
 
+.tagline li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.tagline .ic {
+  margin-top: 0;
+}
+
 .hero-meta {
   display: grid;
   gap: 0.3rem;
@@ -258,7 +268,9 @@ h1 {
 }
 
 .btn {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   padding: 0.5rem 1rem;
   border: 1px solid var(--line);
   border-radius: 0.5rem;
@@ -277,6 +289,14 @@ h1 {
   border-color: var(--accent);
   background: var(--accent);
   color: var(--on-accent);
+}
+
+.btn .ic {
+  margin-top: 0;
+}
+
+.btn.primary .ic {
+  stroke: currentColor;
 }
 
 .btn.primary:hover {
