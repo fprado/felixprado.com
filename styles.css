@@ -291,6 +291,19 @@ h1 {
   color: var(--on-accent);
 }
 
+/* icons set inside running text (skills, certifications, education, community) */
+.skill dt .ic,
+.cert-name .ic,
+.entry-title .ic,
+.item-title .ic,
+[itemprop="award"] .ic {
+  display: inline-block;
+  width: 1.05em;
+  height: 1.05em;
+  margin: 0 0.5em 0 0;
+  vertical-align: -0.17em;
+}
+
 .btn .ic {
   margin-top: 0;
 }
