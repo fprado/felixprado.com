@@ -98,7 +98,7 @@ def obi_entry(title, d, company, bullets, stk, stats):
 
 def metrics():
     cells = [("12+","teams on the pipelines I built"),
-             (">50%","faster pipeline runs, progressively"),
+             ("40+","releases of the shared pipeline since 2024"),
              ("50+","microservices on Kubernetes"),
              ("4","engineers led")]
     cw = (CW-DATEW)/4
@@ -220,14 +220,14 @@ s += section("experience", 3)
 s += entry("Platform Engineer &amp; Team Lead", "Mar 2022 → now",
     "Mindcurv <font size=\"7\">(Acquired by Accenture Song in 2025)</font><br/>Remote",
     ["Lead a <b>team of 4 engineers</b> (DevOps, infra, dev) running the delivery platform of a major German DIY retailer’s e-commerce, with <b>50+ microservices on Kubernetes</b>.",
-     "Created standardized <b>CI/CD and DevSecOps pipelines, adopted and still used by 12+ teams</b>; through continuous improvement, execution times have dropped by <b>more than 50%</b>.",
-     "Pipeline scope: build and versioning (Maven, Gradle, Node), SAST, secret detection, dependency and container-image scanning, unit, E2E and contract testing (PACT).",
+     "Created standardized <b>CI/CD and DevSecOps pipelines, adopted and still used by 12+ teams</b>; execution times reduced progressively through caching, parallel jobs and incremental checks.",
+     "Pipeline scope: build and versioning (Maven, Gradle, Node), SAST, secret detection, dependency and container-image scanning, unit and E2E testing.",
      "Built <b>golden paths</b>: standardized Dockerization, Helm/Kustomize packaging and GitOps delivery with ArgoCD, so teams ship autonomously without deep platform knowledge.",
      "With my team, defined Kafka SLIs and built the Java and Node libraries that applications integrate to report them. As part of the golden paths, created an <b>AI agent skill</b> that analyses each application’s Spring Boot version and Kafka setup to reduce adoption time.",
      "Observability with Prometheus and Grafana, API management with Anypoint Flex Gateway, Kubernetes optimization and support.",
      "Mentor engineers and run DevOps workshops on pipelines, Kubernetes and delivery practices."],
     "Kubernetes · Helm · Kustomize · ArgoCD · GitLab CI · GitHub Actions · Terraform · GCP · AWS · Prometheus · Grafana · Keycloak",
-    stats=[("12+","teams on the pipelines I built"),(">50%","faster pipeline runs, progressively"),
+    stats=[("12+","teams on the pipelines I built"),("40+","releases of the shared pipeline since 2024"),
            ("50+","microservices on Kubernetes"),("4","engineers led")])
 s.append(PageBreak())
 s += entry("Senior Software Engineer", "Jun 2021 → Mar 2022", "Solera · Sevilla, Spain",
