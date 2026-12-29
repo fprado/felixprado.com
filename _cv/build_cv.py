@@ -115,7 +115,7 @@ def metrics():
 
 def skills_block():
     rows = [("platform:", "Kubernetes · Helm · Kustomize · ArgoCD (GitOps) · KEDA · Docker · Backstage · golden paths · self-service"),
-            ("ci/cd:", "GitLab CI · GitHub Actions · Jenkins · Concourse · Azure DevOps · SAST"),
+            ("ci/cd:", "GitLab CI · GitHub Actions · Jenkins · Concourse · Azure DevOps · Wiz"),
             ("infra:", "Terraform / OpenTofu · AWS · GCP · Azure · Linux"),
             ("observability:", "Prometheus · Grafana · OpenTelemetry · logging · SLOs"),
             ("dev:", "Java · Kotlin · Spring Boot · Python · Go · Bash · REST / OpenAPI"),
