@@ -116,7 +116,7 @@ def metrics():
 def skills_block():
     rows = [("platform:", "Kubernetes · Helm · Kustomize · ArgoCD (GitOps) · KEDA · Docker · golden paths · self-service"),
             ("ci/cd:", "GitLab CI · GitHub Actions · Jenkins · Concourse · Azure DevOps · SAST · secret detection · image scanning"),
-            ("infra:", "Terraform / OpenTofu · GCP · AWS · Azure · Linux"),
+            ("infra:", "Terraform / OpenTofu · AWS · GCP · Azure · Linux"),
             ("observability:", "Prometheus · Grafana · OpenTelemetry · logging · SLOs"),
             ("dev:", "Java · Kotlin · Spring Boot · Python · Go · Bash · REST / OpenAPI · event-driven architecture"),
             ("ai:", "<b>Claude Certified</b> · AI agents · spec-driven development (SDD) · prompt engineering · daily use of Claude, ChatGPT, Gemini, Codex"),
@@ -226,7 +226,7 @@ s += entry("Platform Engineer &amp; Team Lead", "Mar 2022 → now",
      "With my team, defined Kafka SLIs and built the Java and Node libraries that applications integrate to report them. Worked on AI agent skills that let teams apply platform changes (Terraform, instrumentation, pipeline config) by running them, or roll them out fleet-wide.",
      "Observability with Prometheus and Grafana, API management with Anypoint Flex Gateway, Kubernetes optimization and support.",
      "Mentor engineers and run DevOps workshops on pipelines, Kubernetes and delivery practices."],
-    "Kubernetes · Helm · Kustomize · ArgoCD · GitLab CI · GitHub Actions · Terraform · GCP · AWS · Prometheus · Grafana · Keycloak",
+    "Kubernetes · Helm · Kustomize · ArgoCD · GitLab CI · GitHub Actions · Terraform · AWS · GCP · Prometheus · Grafana · Keycloak",
     stats=[("12+","teams on the pipelines I built"),("40+","releases of the shared pipeline since 2024"),
            ("50+","microservices on Kubernetes"),("4","engineers led")])
 s.append(PageBreak())
