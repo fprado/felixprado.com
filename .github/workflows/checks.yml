@@ -47,7 +47,6 @@ jobs:
           args: >-
             --no-progress --max-retries 2 --timeout 20 --root-dir "$GITHUB_WORKSPACE"
             --accept '200..=299,403,429'
-            --exclude 'ws4d\.e-technik\.uni-rostock\.de' --exclude 'ceda\.polimi\.it'
             --exclude 'linkedin\.com'
             --exclude 'felixprado\.com/files/' --exclude 'felixprado\.com/images/'
             --exclude '^https://felixprado\.com/(es/)?$'
