@@ -1,6 +1,6 @@
 # felixprado.com
 
-Personal CV and portfolio of Félix Prado, in English and Spanish. A static site served at <https://felixprado.com> from GitHub Pages: hand-written HTML and one stylesheet, no build step, no framework, no JavaScript of its own.
+Personal CV and portfolio of Félix Prado, in English and Spanish. A static site served at <https://felixprado.com> from GitHub Pages: hand-written HTML and one stylesheet, no build step, no framework, and no JavaScript beyond two tiny inline scripts that remember and apply the language choice (a first visit from a Spanish browser goes to `/es/`).
 
 ## Preview
 
