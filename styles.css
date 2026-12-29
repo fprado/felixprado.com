@@ -783,6 +783,19 @@ h1 {
 
 /* ---------- print ---------- */
 
+.lead {
+  max-width: 34rem;
+  color: var(--muted);
+}
+
+.site-footer {
+  margin: 0;
+  padding: 1.5rem 0 3rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
 @media print {
   :root {
     --bg: #fff;
